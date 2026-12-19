@@ -15,6 +15,21 @@ Route::prefix('api')->group(function(){
   Route::delete('/projects/{id}',[ProjectController::class,'destroy'])->whereNumber('id');
  });
 });
-Route::get('/',function(){return redirect('/studio/index.html');});
+foreach (['home', 'about', 'guide', 'contact', 'privacy'] as $page) {
+    Route::view($page === 'home' ? '/' : '/'.$page, 'site', ['page' => $page]);
+}
+Route::post('/contact', function (Illuminate\Http\Request $request) {
+    $data = $request->validate([
+        'email' => 'required|string|email|max:254',
+        'message' => 'required|string|min:5|max:3000',
+    ], [
+        'email.*' => 'أدخل بريداً إلكترونياً صالحاً.',
+        'message.*' => 'اكتب رسالة من 5 إلى 3000 حرف.',
+    ]);
+    Illuminate\Support\Facades\DB::table('contact_messages')->insert(
+        $data + ['created_at' => now(), 'updated_at' => now()]
+    );
+    return redirect('/contact')->with('sent', true);
+})->middleware('throttle:5,1');
 Route::get('/studio',function(){return redirect('/studio/index.html');});
 Route::get('/login',fn()=>response()->json(['message'=>'Unauthenticated.'],401))->name('login');
