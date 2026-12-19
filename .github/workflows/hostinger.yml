@@ -1,0 +1,56 @@
+name: Build Hostinger release
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: collectify-hostinger
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          tools: composer:v2
+          extensions: mbstring, pdo_mysql
+      - name: Prepare standalone Laravel release
+        run: |
+          set -euo pipefail
+          mkdir -p bootstrap/cache storage/framework/{views,sessions,cache/data}
+          composer install --no-dev --prefer-dist --no-interaction --optimize-autoloader
+          php artisan route:list --except-vendor
+          test -s public/studio/index.html
+          test -s public/site/preferences.js
+          test -s public/site/brand.css
+          git init -b hostinger "$RUNNER_TEMP/release"
+          cp -R app bootstrap config database public resources routes vendor artisan composer.json composer.lock "$RUNNER_TEMP/release/"
+          cd "$RUNNER_TEMP/release"
+          rm -f bootstrap/cache/*.php
+          touch bootstrap/cache/.gitkeep bootstrap/hostinger.flag
+          printf 'Require all denied\n' > .htaccess
+          test -z "$(find . -name '.env' -print -quit)"
+      - name: Publish deployment branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/release"
+          git config user.name "Collectify deployment"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          gh auth setup-git
+          if git ls-remote --exit-code origin refs/heads/hostinger; then
+            git fetch --depth=1 origin refs/heads/hostinger
+            git reset --mixed FETCH_HEAD
+          fi
+          git add --force -A
+          git commit --allow-empty -m "Release $GITHUB_SHA"
+          git push origin HEAD:refs/heads/hostinger

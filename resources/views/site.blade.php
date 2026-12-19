@@ -1,34 +1,21 @@
+@extends('layout')
 @php
-$pages=['home'=>'الرئيسية','guide'=>'دليل البدء','about'=>'عن الموقع','contact'=>'تواصل معنا','privacy'=>'الخصوصية'];
+$en=session('lang')==='en';
+$pages=$en?['home'=>'Virtual electronics lab','about'=>'About','guide'=>'Getting started','privacy'=>'Privacy','contact'=>'Contact']:['home'=>'مختبر الدارات الإلكترونية','about'=>'عن الموقع','guide'=>'دليل البدء','privacy'=>'الخصوصية','contact'=>'تواصل معنا'];
 @endphp
-<!doctype html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{{ $page==='home'?'مختبر الدارات الإلكترونية':$pages[$page] }} | Collectify</title>
-<meta name="description" content="صمّم دارات إلكترونية مباشرة في المتصفح، وصِل القطع وجرّب المحاكاة وافحص الجهد والتيار مع Collectify.">
-<link rel="stylesheet" href="/site/site.css">
-</head>
-<body>
-<header><div class="wrap bar">
-<a class="logo" dir="ltr" href="/"><svg width="36" height="36" viewBox="0 0 36 36"><rect width="36" height="36" rx="10" fill="#0a0f1c"/><g fill="none" stroke="#d4ba8b" stroke-width="2"><path d="M11 13h10v10h5M11 13v10"/><circle cx="11" cy="11" r="3"/><circle cx="11" cy="25" r="2"/><circle cx="27" cy="23" r="2"/></g></svg>Collectify</a>
-<nav>@foreach($pages as $id=>$name)
-@if($id!=='privacy')<a href="{{ $id==='home'?'/':'/'.$id }}" @if($id===$page) aria-current="page" @endif>{{ $name }}</a>@endif
-@endforeach</nav>
-<a class="button" href="/studio/index.html">ابدأ الإنشاء <span>↖</span></a>
-</div></header>
-<main class="wrap">
+@section('title',$pages[$page])
+@section('content')
+
 @if($page==='home')
 <section class="hero">
-<div><div class="tag">مختبر إلكترونيات تفاعلي</div>
-<h1>صمّم دارتك.<br><em>وشوف كيف بتشتغل.</em></h1>
-<p>جرّب توصيل القطع الإلكترونية في مساحة ثلاثية الأبعاد. غيّر القيم وراقب الجهد والتيار واكتشف أخطاء التوصيل مباشرة من متصفّحك.</p>
-<div class="actions"><a class="button" href="/studio/index.html">أنشئ دارة الآن <span>←</span></a><a href="/guide">كيف أبدأ؟</a></div>
-<small>ابدأ مجاناً من دون تسجيل حساب أو تثبيت برامج.</small></div>
+<div><div class="tag">{{ $en?'Interactive electronics lab':'مختبر إلكترونيات تفاعلي' }}</div>
+<h1>{{ $en?'Design a circuit.':'صمّم دارتك.' }}<br><em>{{ $en?'See it work.':'وشوف كيف بتشتغل.' }}</em></h1>
+<p>{{ $en?'Connect components in 3D. Adjust values, measure voltage and current, and spot wiring issues as you build.':'جرّب توصيل القطع الإلكترونية في مساحة ثلاثية الأبعاد. غيّر القيم وراقب الجهد والتيار واكتشف أخطاء التوصيل مباشرة من متصفّحك.' }}</p>
+<div class="actions"><a class="button" href="/studio/index.html">{{ $en?'Start building':'أنشئ دارة الآن ' }}<span>←</span></a><a href="/guide">{{ $en?'How it works':'كيف أبدأ؟' }}</a></div>
+<small>{{ $en?'Start free. No account or installation required.':'ابدأ مجاناً من دون تسجيل حساب أو تثبيت برامج.' }}</small></div>
 <div class="demo">
-<div class="row"><b>تجربة سريعة</b><span class="live">● &nbsp; محاكاة مباشرة</span></div>
-<svg viewBox="0 0 500 285" role="img" aria-label="دارة بطارية ومقاومة وصمام ضوئي متصلة على التوالي">
+<div class="row"><b>{{ $en?'Try it now':'تجربة سريعة' }}</b><span class="live">{{ $en?'● Live simulation':'●   محاكاة مباشرة' }}</span></div>
+<svg viewBox="0 0 500 285" role="img" aria-label="{{ $en?'LED circuit':'دارة الصمام الضوئي' }}">
 <defs>
 <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#8995a5"/><stop offset=".35" stop-color="#fff"/><stop offset="1" stop-color="#576279"/></linearGradient>
 <linearGradient id="case" x2="1" y2="0"><stop stop-color="#121923"/><stop offset=".35" stop-color="#45505e"/><stop offset=".85" stop-color="#162030"/><stop offset="1" stop-color="#0c1019"/></linearGradient>
@@ -50,22 +37,22 @@ $pages=['home'=>'الرئيسية','guide'=>'دليل البدء','about'=>'عن
 <rect x="367" y="166" width="76" height="12" rx="5" fill="#db3426"/>
 <path stroke="#ffe1cb" stroke-width="5" stroke-linecap="round" fill="none" d="M383 136Q383 121 396 116"/>
 </svg>
-<div class="row"><label for="res">غيّر المقاومة</label><output id="amps" dir="ltr">8.7 mA</output></div>
+<div class="row"><label for="res">{{ $en?'Adjust resistance':'غيّر المقاومة' }}</label><output id="amps" dir="ltr">8.7 mA</output></div>
 <input type="range" id="res" min="0" max="4" value="1" step="1" dir="ltr">
 <div class="row limits" dir="ltr"><span>220 Ω</span><span>990 Ω</span></div>
 </div>
 </section>
 <section class="features">
-<article><i>01</i><h2>اختر القطع</h2><p>اختر من بين 24 نوعاً من القطع، من المقاومة البسيطة إلى لوحة Arduino Uno.</p></article>
-<article><i>02</i><h2>صِل الأطراف</h2><p>اسحب السلك بين طرفين، وقرّب المشهد أو غيّر زاوية الرؤية لتفحص التوصيلات.</p></article>
-<article><i>03</i><h2>اختبر واحفظ</h2><p>شغّل المحاكاة وراجع التنبيهات، ثم سجّل الدخول لحفظ دارتك أو تصدير نسخة JSON.</p></article>
+<article><i>01</i><h2>{{ $en?'Choose parts':'اختر القطع' }}</h2><p>{{ $en?'Explore 24 components, from a single resistor to an Arduino Uno board.':'اختر من بين 24 نوعاً من القطع، من المقاومة البسيطة إلى لوحة Arduino Uno.' }}</p></article>
+<article><i>02</i><h2>{{ $en?'Connect the pins':'صِل الأطراف' }}</h2><p>{{ $en?'Drag a wire from one pin to another. Zoom in or change the camera angle to check your work.':'اسحب السلك بين طرفين، وقرّب المشهد أو غيّر زاوية الرؤية لتفحص التوصيلات.' }}</p></article>
+<article><i>03</i><h2>{{ $en?'Test and save':'اختبر واحفظ' }}</h2><p>{{ $en?'Run a simulation and inspect warnings. Sign in to save your circuit or export a JSON file.':'شغّل المحاكاة وراجع التنبيهات، ثم سجّل الدخول لحفظ دارتك أو تصدير نسخة JSON.' }}</p></article>
 </section>
 <script>
 const slider=document.querySelector('#res')
 slider.oninput=()=>{
  const i=+slider.value,r=[220,330,440,660,990][i]
  document.querySelector('#ohm').textContent=r+' Ω'
- slider.setAttribute('aria-valuetext',r+' أوم')
+ slider.setAttribute('aria-valuetext',r+' Ω')
  document.querySelector('#amps').textContent=(3000/(r+15)).toFixed(1)+' mA'
  document.querySelector('#glow').style.opacity=235/(r+15)
  document.querySelector('#bulb').style.opacity=.17+190/(r+15)
@@ -77,34 +64,36 @@ slider.oninput()
 <section class="page">
 <div class="tag">Collectify</div><h1>{{ $pages[$page] }}</h1>
 @if($page==='guide')
-<h2>١. افتح مثالاً جاهزاً</h2><p>من المختبر، افتح «المشاريع» واختر مثال المؤشّر الذي يعمل بحسّاس. صدّر دارتك الحالية أولاً إذا بدك تحتفظ بنسخة منها.</p>
-<h2>٢. جرّب التوصيل</h2><p>للبدء من الصفر اختر دارة جديدة. أضف مصدر جهد ومقاومة وصمام LED. صِل V+ بالطرف A للمقاومة، والطرف B بالطرف A للصمام، ثم K بالطرف GND للمصدر.</p>
-<h2>٣. راقب النتيجة</h2><p>اضبط المصدر على 5 فولت والمقاومة على 330 أوم. شغّل المحاكاة وحدّد الصمام. مع القيم الافتراضية، ستقرأ قرابة 8.7 ميلي أمبير. جرّب رفع المقاومة وراقب تغيّر التيار.</p>
-<h2>٤. احفظ عملك</h2><p>سجّل الدخول للحفظ في حسابك أو لتنزيل نسخة JSON عبر «تصدير». إذا كنت زائراً، ستفقد التغييرات عند إعادة تحميل الصفحة.</p>
+<h2>{{ $en?'1. Open an example':'١. افتح مثالاً جاهزاً' }}</h2><p>{{ $en?'Open Projects in the studio and choose the sensor indicator. Export your current work first if you need a copy.':'من المختبر، افتح «المشاريع» واختر مثال المؤشّر الذي يعمل بحسّاس. صدّر دارتك الحالية أولاً إذا بدك تحتفظ بنسخة منها.' }}</p>
+<h2>{{ $en?'2. Connect the components':'٢. جرّب التوصيل' }}</h2><p>{{ $en?'Start a new circuit. Add a DC supply, a resistor and an LED. Connect V+ to resistor A, resistor B to LED A, and LED K to GND.':'للبدء من الصفر اختر دارة جديدة. أضف مصدر جهد ومقاومة وصمام LED. صِل V+ بالطرف A للمقاومة، والطرف B بالطرف A للصمام، ثم K بالطرف GND للمصدر.' }}</p>
+<h2>{{ $en?'3. Check the reading':'٣. راقب النتيجة' }}</h2><p>{{ $en?'Set the supply to 5 V and the resistor to 330 Ω. Run the simulation and select the LED. Expect about 8.7 mA with the default settings. Raise the resistance and watch the current change.':'اضبط المصدر على 5 فولت والمقاومة على 330 أوم. شغّل المحاكاة وحدّد الصمام. مع القيم الافتراضية، ستقرأ قرابة 8.7 ميلي أمبير. جرّب رفع المقاومة وراقب تغيّر التيار.' }}</p>
+<h2>{{ $en?'4. Save your work':'٤. احفظ عملك' }}</h2><p>{{ $en?'Sign in to save projects or download JSON. Guest changes are lost on refresh.':'سجّل الدخول للحفظ في حسابك أو لتنزيل نسخة JSON عبر «تصدير». إذا كنت زائراً، ستفقد التغييرات عند إعادة تحميل الصفحة.' }}</p>
 @elseif($page==='about')
-<p>Collectify مختبر إلكترونيات تعليمي يتيح لك تجربة دارة قبل تركيبها. يمكنك العمل بمخطّط ثنائي الأبعاد أو مشاهدة القطع والأسلاك بمجسّمات ثلاثية الأبعاد.</p>
-<h2>ماذا تحاكي الدارة؟</h2><p>يحسب المختبر الجهد والتيار بنموذج مبسّط، ويحاكي إشارات رقمية وشحن المكثّفات. توضّح لوحة التشخيص مشكلات مثل تعارض مصادر الجهد أو تجاوز تيار الصمام.</p>
-<h2>حدود المحاكاة</h2><p>نماذج المعالج والذاكرة والأردوينو تعليمية. لا تنفّذ برامج Arduino ولا تحسب الحرارة أو سلوك جميع القطع الفعلية بدقة.</p>
+<p>{{ $en?'Collectify is a virtual electronics lab where you can try a circuit before assembling it. Work in 2D or explore parts and wiring in 3D.':'Collectify مختبر إلكترونيات تعليمي يتيح لك تجربة دارة قبل تركيبها. يمكنك العمل بمخطّط ثنائي الأبعاد أو مشاهدة القطع والأسلاك بمجسّمات ثلاثية الأبعاد.' }}</p>
+<h2>{{ $en?'What can I simulate?':'ماذا تحاكي الدارة؟' }}</h2><p>{{ $en?'The lab estimates voltage and current and models digital signals and capacitor charging. Diagnostics highlight problems such as conflicting supplies and excessive LED current.':'يحسب المختبر الجهد والتيار بنموذج مبسّط، ويحاكي إشارات رقمية وشحن المكثّفات. توضّح لوحة التشخيص مشكلات مثل تعارض مصادر الجهد أو تجاوز تيار الصمام.' }}</p>
+<h2>{{ $en?'Model limitations':'حدود المحاكاة' }}</h2><p>{{ $en?'The CPU, memory and Arduino models are educational. They do not execute Arduino sketches or predict heat and exact hardware behavior.':'نماذج المعالج والذاكرة والأردوينو تعليمية. لا تنفّذ برامج Arduino ولا تحسب الحرارة أو سلوك جميع القطع الفعلية بدقة.' }}</p>
 @elseif($page==='privacy')
-<h2>على جهازك</h2><p>يحتفظ المتصفح باللغة المختارة في التخزين المحلي. لا تُحفظ دارات الزائر تلقائياً.</p>
-<h2>الحساب والمشاريع</h2><p>عند التسجيل نخزّن الاسم والبريد وبصمة كلمة المرور. عند الحفظ بحسابك تُخزّن أسماء المشاريع وتصاميمها على الخادم. نستخدم ملفات تعريف الارتباط لإدارة الجلسة وحماية النماذج.</p>
-<h2>رسائل التواصل</h2><p>نحفظ عنوان البريد ونص الرسالة وتاريخها لمتابعة طلبك. لا ترسل كلمات مرور أو مفاتيح سرية. للاستفسار عن بياناتك أو طلب حذفها استخدم <a href="/contact">نموذج التواصل</a>.</p>
+<h2>{{ $en?'On your device':'على جهازك' }}</h2><p>{{ $en?'We store language and appearance preferences locally. Guest projects are not saved automatically.':'يحتفظ المتصفح باللغة والمظهر المختارين في التخزين المحلي. لا تُحفظ دارات الزائر تلقائياً.' }}</p>
+<h2>{{ $en?'Accounts and projects':'الحساب والمشاريع' }}</h2><p>{{ $en?'We store your name, email, password hash and last sign-in. Saved designs are stored on our server and accessible to the site administrator. Cookies maintain sessions and protect forms.':'عند التسجيل نخزّن الاسم والبريد وبصمة كلمة المرور ووقت آخر دخول. يمكن لمسؤول الموقع الاطلاع على التصاميم المحفوظة. عند الحفظ بحسابك تُخزّن أسماء المشاريع وتصاميمها على الخادم. نستخدم ملفات تعريف الارتباط لإدارة الجلسة وحماية النماذج.' }}</p>
+<h2>{{ $en?'Messages':'رسائل التواصل' }}</h2><p>{{ $en?'We store your email, message and submission date to respond to requests. Never send passwords or keys. For data questions or deletion requests use our':'نحفظ عنوان البريد ونص الرسالة وتاريخها لمتابعة طلبك. لا ترسل كلمات مرور أو مفاتيح سرية. للاستفسار عن بياناتك أو طلب حذفها استخدم ' }}<a href="/contact">{{ $en?'contact form':'نموذج التواصل' }}</a>.</p>
+<h2>{{ $en?'Analytics':'التحليلات' }}</h2>
+<p>{{ $en?'With permission, we record pages viewed, referral domains and a random browser ID and enable Google Analytics. Change your choice in the footer.':'بموافقتك نسجّل الصفحات التي زرتها ونطاق الإحالة ومعرّفاً عشوائياً للمتصفح ونفعّل Google Analytics. يمكنك تغيير اختيارك من التذييل.' }}</p>
 @elseif($page==='contact')
-<p>عندك اقتراح أو واجهتك مشكلة في المختبر؟ اكتب لنا الخطوات اللي جرّبتها واسم المتصفّح من دون إرسال كلمات مرور.</p>
-@if(session('sent'))<p class="success" role="status">وصلتنا رسالتك، شكراً لتواصلك معنا.</p>@endif
+<a dir="ltr" href="mailto:info@collectify.sbs">info@collectify.sbs</a>
+<p>{{ $en?'Have a suggestion or a problem? Include the steps and your browser, without sharing passwords.':'عندك اقتراح أو واجهتك مشكلة في المختبر؟ اكتب لنا الخطوات اللي جرّبتها واسم المتصفّح من دون إرسال كلمات مرور.' }}</p>
+@if(session('sent'))<p class="success" role="status">{{ $en?'Message received. Thank you for reaching out.':'وصلتنا رسالتك، شكراً لتواصلك معنا.' }}</p>@endif
 <form method="post" action="/contact">
 @csrf
-<label>البريد الإلكتروني<input name="email" type="email" autocomplete="email" dir="ltr" required maxlength="254" value="{{ old('email') }}"></label>
+<label>{{ $en?'Email':'البريد الإلكتروني' }}<input name="email" type="email" autocomplete="email" dir="ltr" required maxlength="254" value="{{ old('email') }}"></label>
 @error('email')<strong>{{ $message }}</strong>@enderror
-<label>الرسالة<textarea name="message" dir="auto" required minlength="5" maxlength="3000" rows="6">{{ old('message') }}</textarea></label>
+<label>{{ $en?'Message':'الرسالة' }}<textarea name="message" dir="auto" required minlength="5" maxlength="3000" rows="6">{{ old('message') }}</textarea></label>
 @error('message')<strong>{{ $message }}</strong>@enderror
-<p>نحفظ بريدك ورسالتك لمتابعة طلبك. <a href="/privacy">تفاصيل الخصوصية</a></p>
-<button class="button">إرسال الرسالة ←</button>
+<p>{{ $en?'We store your email and message to follow up.':'نحفظ بريدك ورسالتك لمتابعة طلبك. ' }}<a href="/privacy">{{ $en?'Privacy details':'تفاصيل الخصوصية' }}</a></p>
+<button class="button">{{ $en?'Send message →':'إرسال الرسالة ←' }}</button>
 </form>
 @endif
-@if($page!=='contact')<a class="button" href="/studio/index.html">افتح المختبر ←</a>@endif
+@if($page!=='contact')<a class="button" href="/studio/index.html">{{ $en?'Open studio →':'افتح المختبر ←' }}</a>@endif
 </section>
 @endif
-</main>
-<footer><div class="wrap row"><b dir="ltr">© {{ date('Y') }} Collectify</b><a href="/about">عن الموقع</a><a href="/contact">تواصل معنا</a><a href="/privacy">الخصوصية</a></div></footer>
-</body></html>
+
+@endsection
