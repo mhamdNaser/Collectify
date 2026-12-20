@@ -29,6 +29,14 @@ app()->instance('request',Request::create('/api/login','POST'));
 event(new Illuminate\Auth\Events\Failed('web',null,['email'=>'test@example.test']));
 check(DB::table('login_events')->count()===1);
 view()->share('errors',new Illuminate\Support\ViewErrorBag);
+foreach([null,new User] as $visitor){
+ $request=Request::create('/admin');
+ $request->setUserResolver(fn()=>$visitor);
+ $login=(new AdminController)->index($request);
+ check(str_contains($login->getContent(),'action="/admin/login"'));
+ check(!str_contains($login->getContent(),'class="dash"'));
+ check($login->headers->hasCacheControlDirective('no-store'));
+}
 foreach(['parts','logins'] as $tab){
  $r=Request::create('/admin','GET',compact('tab'));
  $r->setUserResolver(fn()=>$user);

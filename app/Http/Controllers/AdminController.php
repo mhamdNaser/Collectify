@@ -19,8 +19,7 @@ class AdminController {
  }
 
  public function index(Request $r){
-  if(!$r->user())return response()->view('admin-login')->header('Cache-Control','private, no-store');
-  abort_unless($r->user()->is_admin,403);
+  if(!$r->user()?->is_admin)return response()->view('admin-login')->header('Cache-Control','private, no-store');
   $days=in_array($r->integer('days'),[7,30,90])?$r->integer('days'):30;
   $from=now()->startOfDay()->subDays($days-1);
   $views=DB::table('site_views')->where('visited_at','>=',$from);

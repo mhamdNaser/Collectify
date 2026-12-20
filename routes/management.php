@@ -12,7 +12,7 @@ Route::post('/admin/logout',function(Request $r){
  Auth::logout();
  $r->session()->invalidate();
  $r->session()->regenerateToken();
- return redirect('/');
+ return redirect('/admin');
 });
 Route::get('/language/{lang}',function(Request $r,string $lang){
  $r->session()->put('lang',$lang);
