@@ -9,7 +9,7 @@ $pages=$en?['home'=>'Virtual electronics lab','about'=>'About','guide'=>'Getting
 @if($page==='home')
 <section class="hero">
 <div><div class="tag">{{ $en?'Interactive electronics lab':'مختبر إلكترونيات تفاعلي' }}</div>
-<h1>{{ $en?'Design a circuit.':'صمّم دارتك.' }}<br><em>{{ $en?'See it work.':'وشوف كيف بتشتغل.' }}</em></h1>
+<h1>{{ $en?'Design a circuit.':'صمّم دارتك.' }}<br><em>{{ $en?'See it work.':'وشاهدها تعمل.' }}</em></h1>
 <p>{{ $en?'Connect components in 3D. Adjust values, measure voltage and current, and spot wiring issues as you build.':'جرّب توصيل القطع الإلكترونية في مساحة ثلاثية الأبعاد. غيّر القيم وراقب الجهد والتيار واكتشف أخطاء التوصيل مباشرة من متصفّحك.' }}</p>
 <div class="actions"><a class="button" href="{{config('studio.url')}}">{{ $en?'Start building':'أنشئ دارة الآن ' }}<span>←</span></a><a href="/guide">{{ $en?'How it works':'كيف أبدأ؟' }}</a></div>
 <small>{{ $en?'Start free. No account or installation required.':'ابدأ مجاناً من دون تسجيل حساب أو تثبيت برامج.' }}</small></div>
@@ -43,7 +43,7 @@ $pages=$en?['home'=>'Virtual electronics lab','about'=>'About','guide'=>'Getting
 </div>
 </section>
 <section class="features">
-<article><i>01</i><h2>{{ $en?'Choose parts':'اختر القطع' }}</h2><p>{{ $en?'Explore 24 components, from a single resistor to an Arduino Uno board.':'اختر من بين 24 نوعاً من القطع، من المقاومة البسيطة إلى لوحة Arduino Uno.' }}</p></article>
+<article><i>01</i><h2>{{ $en?'Choose parts':'اختر القطع' }}</h2><p>{{ $en?'Explore components, from a single resistor to an Arduino Uno board.':'اختر من بين 24 نوعاً من القطع، من المقاومة البسيطة إلى لوحة Arduino Uno.' }}</p></article>
 <article><i>02</i><h2>{{ $en?'Connect the pins':'صِل الأطراف' }}</h2><p>{{ $en?'Drag a wire from one pin to another. Zoom in or change the camera angle to check your work.':'اسحب السلك بين طرفين، وقرّب المشهد أو غيّر زاوية الرؤية لتفحص التوصيلات.' }}</p></article>
 <article><i>03</i><h2>{{ $en?'Test and save':'اختبر واحفظ' }}</h2><p>{{ $en?'Run a simulation and inspect warnings. Sign in to save your circuit or export a JSON file.':'شغّل المحاكاة وراجع التنبيهات، ثم سجّل الدخول لحفظ دارتك أو تصدير نسخة JSON.' }}</p></article>
 </section>
@@ -77,7 +77,7 @@ slider.oninput()
 <h2>{{ $en?'Accounts and projects':'الحساب والمشاريع' }}</h2><p>{{ $en?'We store your name, email, password hash and last sign-in. Saved designs are stored on our server and accessible to the site administrator. Cookies maintain sessions and protect forms.':'عند التسجيل نخزّن الاسم والبريد وبصمة كلمة المرور ووقت آخر دخول. يمكن لمسؤول الموقع الاطلاع على التصاميم المحفوظة. عند الحفظ بحسابك تُخزّن أسماء المشاريع وتصاميمها على الخادم. نستخدم ملفات تعريف الارتباط لإدارة الجلسة وحماية النماذج.' }}</p>
 <h2>{{ $en?'Messages':'رسائل التواصل' }}</h2><p>{{ $en?'We store your email, message and submission date to respond to requests. Never send passwords or keys. For data questions or deletion requests use our':'نحفظ عنوان البريد ونص الرسالة وتاريخها لمتابعة طلبك. لا ترسل كلمات مرور أو مفاتيح سرية. للاستفسار عن بياناتك أو طلب حذفها استخدم ' }}<a href="/contact">{{ $en?'contact form':'نموذج التواصل' }}</a>.</p>
 <h2>{{ $en?'Analytics':'التحليلات' }}</h2>
-<p>{{ $en?'With permission, we record pages viewed, referral domains and a random browser ID and enable Google Analytics. Change your choice in the footer.':'بموافقتك نسجّل الصفحات التي زرتها ونطاق الإحالة ومعرّفاً عشوائياً للمتصفح ونفعّل Google Analytics. يمكنك تغيير اختيارك من التذييل.' }}</p>
+<p>{{ $en?'With permission, we record component placements, pages viewed, referral domains and a random browser ID and enable Google Analytics. Change your choice in the footer.':'بموافقتك نسجّل مرات إضافة القطع والصفحات التي زرتها ونطاق الإحالة ومعرّفاً عشوائياً للمتصفح ونفعّل Google Analytics. يمكنك تغيير اختيارك من التذييل.' }}</p>
 @elseif($page==='contact')
 <a dir="ltr" href="mailto:info@collectify.sbs">info@collectify.sbs</a>
 <p>{{ $en?'Have a suggestion or a problem? Include the steps and your browser, without sharing passwords.':'عندك اقتراح أو واجهتك مشكلة في المختبر؟ اكتب لنا الخطوات اللي جرّبتها واسم المتصفّح من دون إرسال كلمات مرور.' }}</p>

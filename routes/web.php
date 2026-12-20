@@ -18,7 +18,7 @@ Route::prefix('api')->group(function(){
 foreach (['home', 'about', 'guide', 'contact', 'privacy'] as $page) {
     Route::view($page === 'home' ? '/' : '/'.$page, 'site', ['page' => $page]);
 }
-Route::post('/contact', function (Illuminate\Http\Request $request) {
+foreach(['/contact','/api/contact'] as $contactPath)Route::post($contactPath, function (Illuminate\Http\Request $request) {
     $data = $request->validate([
         'email' => 'required|string|email|max:254',
         'message' => 'required|string|min:5|max:3000',
@@ -29,6 +29,7 @@ Route::post('/contact', function (Illuminate\Http\Request $request) {
     Illuminate\Support\Facades\DB::table('contact_messages')->insert(
         $data + ['created_at' => now(), 'updated_at' => now()]
     );
+    if($request->expectsJson())return response()->noContent();
     return redirect('/contact')->with('sent', true);
 })->middleware('throttle:5,1,studio5');
 foreach(['/studio','/studio/index.html'] as $path){
