@@ -11,7 +11,7 @@ $pages=$en?['home'=>'Virtual electronics lab','about'=>'About','guide'=>'Getting
 <div><div class="tag">{{ $en?'Interactive electronics lab':'مختبر إلكترونيات تفاعلي' }}</div>
 <h1>{{ $en?'Design a circuit.':'صمّم دارتك.' }}<br><em>{{ $en?'See it work.':'وشوف كيف بتشتغل.' }}</em></h1>
 <p>{{ $en?'Connect components in 3D. Adjust values, measure voltage and current, and spot wiring issues as you build.':'جرّب توصيل القطع الإلكترونية في مساحة ثلاثية الأبعاد. غيّر القيم وراقب الجهد والتيار واكتشف أخطاء التوصيل مباشرة من متصفّحك.' }}</p>
-<div class="actions"><a class="button" href="/studio/index.html">{{ $en?'Start building':'أنشئ دارة الآن ' }}<span>←</span></a><a href="/guide">{{ $en?'How it works':'كيف أبدأ؟' }}</a></div>
+<div class="actions"><a class="button" href="{{config('app.studio_url',env('STUDIO_URL','https://collectify.sbs/'))}}">{{ $en?'Start building':'أنشئ دارة الآن ' }}<span>←</span></a><a href="/guide">{{ $en?'How it works':'كيف أبدأ؟' }}</a></div>
 <small>{{ $en?'Start free. No account or installation required.':'ابدأ مجاناً من دون تسجيل حساب أو تثبيت برامج.' }}</small></div>
 <div class="demo">
 <div class="row"><b>{{ $en?'Try it now':'تجربة سريعة' }}</b><span class="live">{{ $en?'● Live simulation':'●   محاكاة مباشرة' }}</span></div>
@@ -92,7 +92,7 @@ slider.oninput()
 <button class="button">{{ $en?'Send message →':'إرسال الرسالة ←' }}</button>
 </form>
 @endif
-@if($page!=='contact')<a class="button" href="/studio/index.html">{{ $en?'Open studio →':'افتح المختبر ←' }}</a>@endif
+@if($page!=='contact')<a class="button" href="{{config('app.studio_url',env('STUDIO_URL','https://collectify.sbs/'))}}">{{ $en?'Open studio →':'افتح المختبر ←' }}</a>@endif
 </section>
 @endif
 

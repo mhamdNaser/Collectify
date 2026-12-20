@@ -27,15 +27,14 @@ jobs:
           mkdir -p bootstrap/cache storage/framework/{views,sessions,cache/data}
           composer install --no-dev --prefer-dist --no-interaction --optimize-autoloader
           php artisan route:list --except-vendor
-          test -s public/studio/index.html
           test -s public/site/preferences.js
           test -s public/site/brand.css
-          git init -b hostinger "$RUNNER_TEMP/release"
+          git init -b hostinger-api "$RUNNER_TEMP/release"
+          cp hostinger.htaccess "$RUNNER_TEMP/release/.htaccess"
           cp -R app bootstrap config database public resources routes vendor artisan composer.json composer.lock "$RUNNER_TEMP/release/"
           cd "$RUNNER_TEMP/release"
           rm -f bootstrap/cache/*.php
           touch bootstrap/cache/.gitkeep bootstrap/hostinger.flag
-          printf 'Require all denied\n' > .htaccess
           test -z "$(find . -name '.env' -print -quit)"
       - name: Publish deployment branch
         env:
@@ -47,10 +46,10 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
           gh auth setup-git
-          if git ls-remote --exit-code origin refs/heads/hostinger; then
-            git fetch --depth=1 origin refs/heads/hostinger
+          if git ls-remote --exit-code origin refs/heads/hostinger-api; then
+            git fetch --depth=1 origin refs/heads/hostinger-api
             git reset --mixed FETCH_HEAD
           fi
           git add --force -A
           git commit --allow-empty -m "Release $GITHUB_SHA"
-          git push origin HEAD:refs/heads/hostinger
+          git push origin HEAD:refs/heads/hostinger-api

@@ -22,12 +22,12 @@
 <div class="tools">
 <a href="/language/{{ $en?'ar':'en' }}?to={{ request()->getPathInfo() }}">{{ $en?'العربية':'English' }}</a>
 <button class="theme" type="button" aria-label="{{ $en?'Toggle theme':'تغيير المظهر' }}" onclick="toggleTheme()"></button>
-<a class="button" href="/studio/index.html">{{ $en?'Open studio':'ابدأ الإنشاء' }} <span>↗</span></a>
+<a class="button" href="{{config('app.studio_url',env('STUDIO_URL','https://collectify.sbs/'))}}">{{ $en?'Open studio':'ابدأ الإنشاء' }} <span>↗</span></a>
 </div></div></header>
 <main class="wrap">@yield('content')</main>
 <footer><div class="wrap">
 <div class="footgrid"><div><a href="/" class="logo">Collectify</a><p>{{ $en?'A virtual electronics lab in your browser.':'مختبر إلكترونيات تفاعلي في متصفّحك.' }}</p><a href="mailto:info@collectify.sbs" dir="ltr">info@collectify.sbs</a></div>
-<div><b>{{ $en?'Explore':'استكشف' }}</b><a href="/studio/index.html">{{ $en?'Circuit studio':'مختبر الدارات' }}</a><a href="/guide">{{ $en?'Getting started':'دليل البدء' }}</a></div>
+<div><b>{{ $en?'Explore':'استكشف' }}</b><a href="{{config('app.studio_url',env('STUDIO_URL','https://collectify.sbs/'))}}">{{ $en?'Circuit studio':'مختبر الدارات' }}</a><a href="/guide">{{ $en?'Getting started':'دليل البدء' }}</a></div>
 <div><b>{{ $en?'Information':'معلومات' }}</b><a href="/about">{{ $en?'About us':'عن الموقع' }}</a><a href="/contact">{{ $en?'Contact':'تواصل معنا' }}</a></div>
 </div>
 <div class="row"><b dir="ltr">© {{ date('Y') }} Collectify</b><a href="/privacy">{{ $en?'Privacy':'الخصوصية' }}</a>

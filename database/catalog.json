@@ -1,0 +1,3168 @@
+{
+  "uno": {
+    "name": "Arduino Uno",
+    "category": "Boards",
+    "symbol": "UNO",
+    "color": "#00aabb",
+    "w": 246,
+    "pins": [
+      {
+        "id": "5V",
+        "role": "passive",
+        "side": "left",
+        "label": "5V"
+      },
+      {
+        "id": "GND",
+        "role": "groundIn",
+        "side": "left",
+        "label": "GND"
+      },
+      {
+        "id": "3V3",
+        "role": "output",
+        "side": "left",
+        "label": "3V3"
+      },
+      {
+        "id": "VIN",
+        "role": "passive",
+        "side": "left",
+        "label": "VIN"
+      },
+      {
+        "id": "A0",
+        "role": "input",
+        "side": "left",
+        "label": "A0"
+      },
+      {
+        "id": "A1",
+        "role": "input",
+        "side": "left",
+        "label": "A1"
+      },
+      {
+        "id": "A2",
+        "role": "input",
+        "side": "left",
+        "label": "A2"
+      },
+      {
+        "id": "A3",
+        "role": "input",
+        "side": "left",
+        "label": "A3"
+      },
+      {
+        "id": "A4",
+        "role": "input",
+        "side": "left",
+        "label": "A4"
+      },
+      {
+        "id": "A5",
+        "role": "input",
+        "side": "left",
+        "label": "A5"
+      },
+      {
+        "id": "D0",
+        "role": "input",
+        "side": "right",
+        "label": "D0"
+      },
+      {
+        "id": "D1",
+        "role": "input",
+        "side": "right",
+        "label": "D1"
+      },
+      {
+        "id": "D2",
+        "role": "input",
+        "side": "right",
+        "label": "D2"
+      },
+      {
+        "id": "D3",
+        "role": "input",
+        "side": "right",
+        "label": "D3"
+      },
+      {
+        "id": "D4",
+        "role": "input",
+        "side": "right",
+        "label": "D4"
+      },
+      {
+        "id": "D5",
+        "role": "input",
+        "side": "right",
+        "label": "D5"
+      },
+      {
+        "id": "D6",
+        "role": "input",
+        "side": "right",
+        "label": "D6"
+      },
+      {
+        "id": "D7",
+        "role": "input",
+        "side": "right",
+        "label": "D7"
+      },
+      {
+        "id": "D8",
+        "role": "input",
+        "side": "right",
+        "label": "D8"
+      },
+      {
+        "id": "D9",
+        "role": "input",
+        "side": "right",
+        "label": "D9"
+      },
+      {
+        "id": "D10",
+        "role": "input",
+        "side": "right",
+        "label": "D10"
+      },
+      {
+        "id": "D11",
+        "role": "input",
+        "side": "right",
+        "label": "D11"
+      },
+      {
+        "id": "D12",
+        "role": "input",
+        "side": "right",
+        "label": "D12"
+      },
+      {
+        "id": "D13",
+        "role": "output",
+        "side": "right",
+        "label": "D13"
+      }
+    ],
+    "defaults": {
+      "voltage": 5,
+      "mode": "clock"
+    }
+  },
+  "battery": {
+    "name": "Battery",
+    "category": "Power",
+    "symbol": "BAT",
+    "color": "#cd7623",
+    "w": 144,
+    "pins": [
+      {
+        "id": "+",
+        "role": "powerOut",
+        "side": "right",
+        "label": "+"
+      },
+      {
+        "id": "-",
+        "role": "ground",
+        "side": "right",
+        "label": "-"
+      }
+    ],
+    "defaults": {
+      "voltage": 9
+    }
+  },
+  "motor": {
+    "name": "Motor",
+    "category": "Discrete",
+    "symbol": "M",
+    "color": "#bc8221",
+    "w": 150,
+    "pins": [
+      {
+        "id": "+",
+        "role": "passive",
+        "side": "left",
+        "label": "+"
+      },
+      {
+        "id": "-",
+        "role": "passive",
+        "side": "right",
+        "label": "-"
+      }
+    ],
+    "defaults": {
+      "ohms": 100
+    }
+  },
+  "chip8": {
+    "name": "8 Pin Custom Chip",
+    "category": "Logic",
+    "symbol": "DIP8",
+    "color": "#577189",
+    "w": 162,
+    "pins": [
+      {
+        "id": "1",
+        "role": "input",
+        "side": "left",
+        "label": "1"
+      },
+      {
+        "id": "2",
+        "role": "input",
+        "side": "left",
+        "label": "2"
+      },
+      {
+        "id": "3",
+        "role": "input",
+        "side": "left",
+        "label": "3"
+      },
+      {
+        "id": "GND",
+        "role": "groundIn",
+        "side": "left",
+        "label": "GND"
+      },
+      {
+        "id": "VCC",
+        "role": "power",
+        "side": "right",
+        "label": "VCC"
+      },
+      {
+        "id": "7",
+        "role": "output",
+        "side": "right",
+        "label": "7"
+      },
+      {
+        "id": "6",
+        "role": "output",
+        "side": "right",
+        "label": "6"
+      },
+      {
+        "id": "5",
+        "role": "output",
+        "side": "right",
+        "label": "5"
+      }
+    ],
+    "defaults": {
+      "voltage": 5,
+      "mode": "mirror"
+    }
+  },
+  "capacitor": {
+    "name": "Capacitor",
+    "category": "Discrete",
+    "symbol": "C",
+    "color": "#78bfff",
+    "w": 136,
+    "pins": [
+      {
+        "id": "A",
+        "role": "passive",
+        "side": "left",
+        "label": "A"
+      },
+      {
+        "id": "B",
+        "role": "passive",
+        "side": "right",
+        "label": "B"
+      }
+    ],
+    "defaults": {
+      "microfarads": 100
+    }
+  },
+  "pnp": {
+    "name": "PNP transistor",
+    "category": "Discrete",
+    "symbol": "PNP",
+    "color": "#c7a6ef",
+    "w": 146,
+    "pins": [
+      {
+        "id": "B",
+        "role": "passive",
+        "side": "left",
+        "label": "B"
+      },
+      {
+        "id": "E",
+        "role": "passive",
+        "side": "left",
+        "label": "E"
+      },
+      {
+        "id": "C",
+        "role": "passive",
+        "side": "right",
+        "label": "C"
+      }
+    ],
+    "defaults": {
+      "threshold": 0.7,
+      "onOhms": 20
+    }
+  },
+  "tactile": {
+    "name": "Tactile switch",
+    "category": "Inputs",
+    "symbol": "BTN",
+    "color": "#f8ac63",
+    "w": 142,
+    "pins": [
+      {
+        "id": "A",
+        "role": "passive",
+        "side": "left",
+        "label": "A"
+      },
+      {
+        "id": "B",
+        "role": "passive",
+        "side": "right",
+        "label": "B"
+      }
+    ],
+    "defaults": {}
+  },
+  "timer555": {
+    "name": "555 Timer",
+    "category": "Logic",
+    "symbol": "555",
+    "color": "#ffba72",
+    "w": 172,
+    "pins": [
+      {
+        "id": "GND",
+        "role": "groundIn",
+        "side": "left",
+        "label": "GND"
+      },
+      {
+        "id": "TRIG",
+        "role": "input",
+        "side": "left",
+        "label": "TRIG"
+      },
+      {
+        "id": "OUT",
+        "role": "output",
+        "side": "left",
+        "label": "OUT"
+      },
+      {
+        "id": "RST",
+        "role": "input",
+        "side": "left",
+        "label": "RST"
+      },
+      {
+        "id": "VCC",
+        "role": "power",
+        "side": "right",
+        "label": "VCC"
+      },
+      {
+        "id": "DIS",
+        "role": "passive",
+        "side": "right",
+        "label": "DIS"
+      },
+      {
+        "id": "THR",
+        "role": "input",
+        "side": "right",
+        "label": "THR"
+      },
+      {
+        "id": "CTRL",
+        "role": "input",
+        "side": "right",
+        "label": "CTRL"
+      }
+    ],
+    "defaults": {
+      "voltage": 5
+    }
+  },
+  "power": {
+    "name": "DC supply",
+    "category": "Power",
+    "symbol": "V",
+    "color": "#e4ae62",
+    "w": 128,
+    "pins": [
+      {
+        "id": "V+",
+        "role": "powerOut",
+        "side": "right",
+        "label": "V+"
+      },
+      {
+        "id": "GND",
+        "role": "ground",
+        "side": "right",
+        "label": "GND"
+      }
+    ],
+    "defaults": {
+      "voltage": 3.3
+    }
+  },
+  "ground": {
+    "name": "Ground",
+    "category": "Power",
+    "symbol": "⏚",
+    "color": "#9cabbf",
+    "w": 108,
+    "pins": [
+      {
+        "id": "GND",
+        "role": "ground",
+        "side": "right",
+        "label": "GND"
+      }
+    ],
+    "defaults": {}
+  },
+  "breadboard": {
+    "name": "Prototype board",
+    "category": "Boards",
+    "symbol": "PCB",
+    "color": "#8cabb7",
+    "w": 170,
+    "pins": [
+      {
+        "id": "V1",
+        "role": "passive",
+        "side": "left",
+        "label": "V1"
+      },
+      {
+        "id": "G1",
+        "role": "passive",
+        "side": "left",
+        "label": "G1"
+      },
+      {
+        "id": "A1",
+        "role": "passive",
+        "side": "left",
+        "label": "A1"
+      },
+      {
+        "id": "B1",
+        "role": "passive",
+        "side": "left",
+        "label": "B1"
+      },
+      {
+        "id": "V2",
+        "role": "passive",
+        "side": "right",
+        "label": "V2"
+      },
+      {
+        "id": "G2",
+        "role": "passive",
+        "side": "right",
+        "label": "G2"
+      },
+      {
+        "id": "A2",
+        "role": "passive",
+        "side": "right",
+        "label": "A2"
+      },
+      {
+        "id": "B2",
+        "role": "passive",
+        "side": "right",
+        "label": "B2"
+      },
+      {
+        "id": "H0_0",
+        "role": "passive",
+        "side": "hole",
+        "label": "A1",
+        "row": 0,
+        "col": 0
+      },
+      {
+        "id": "H0_1",
+        "role": "passive",
+        "side": "hole",
+        "label": "A2",
+        "row": 0,
+        "col": 1
+      },
+      {
+        "id": "H0_2",
+        "role": "passive",
+        "side": "hole",
+        "label": "A3",
+        "row": 0,
+        "col": 2
+      },
+      {
+        "id": "H0_3",
+        "role": "passive",
+        "side": "hole",
+        "label": "A4",
+        "row": 0,
+        "col": 3
+      },
+      {
+        "id": "H0_4",
+        "role": "passive",
+        "side": "hole",
+        "label": "A5",
+        "row": 0,
+        "col": 4
+      },
+      {
+        "id": "H0_5",
+        "role": "passive",
+        "side": "hole",
+        "label": "A6",
+        "row": 0,
+        "col": 5
+      },
+      {
+        "id": "H0_6",
+        "role": "passive",
+        "side": "hole",
+        "label": "A7",
+        "row": 0,
+        "col": 6
+      },
+      {
+        "id": "H0_7",
+        "role": "passive",
+        "side": "hole",
+        "label": "A8",
+        "row": 0,
+        "col": 7
+      },
+      {
+        "id": "H0_8",
+        "role": "passive",
+        "side": "hole",
+        "label": "A9",
+        "row": 0,
+        "col": 8
+      },
+      {
+        "id": "H0_9",
+        "role": "passive",
+        "side": "hole",
+        "label": "A10",
+        "row": 0,
+        "col": 9
+      },
+      {
+        "id": "H0_10",
+        "role": "passive",
+        "side": "hole",
+        "label": "A11",
+        "row": 0,
+        "col": 10
+      },
+      {
+        "id": "H0_11",
+        "role": "passive",
+        "side": "hole",
+        "label": "A12",
+        "row": 0,
+        "col": 11
+      },
+      {
+        "id": "H0_12",
+        "role": "passive",
+        "side": "hole",
+        "label": "A13",
+        "row": 0,
+        "col": 12
+      },
+      {
+        "id": "H0_13",
+        "role": "passive",
+        "side": "hole",
+        "label": "A14",
+        "row": 0,
+        "col": 13
+      },
+      {
+        "id": "H0_14",
+        "role": "passive",
+        "side": "hole",
+        "label": "A15",
+        "row": 0,
+        "col": 14
+      },
+      {
+        "id": "H0_15",
+        "role": "passive",
+        "side": "hole",
+        "label": "A16",
+        "row": 0,
+        "col": 15
+      },
+      {
+        "id": "H1_0",
+        "role": "passive",
+        "side": "hole",
+        "label": "B1",
+        "row": 1,
+        "col": 0
+      },
+      {
+        "id": "H1_1",
+        "role": "passive",
+        "side": "hole",
+        "label": "B2",
+        "row": 1,
+        "col": 1
+      },
+      {
+        "id": "H1_2",
+        "role": "passive",
+        "side": "hole",
+        "label": "B3",
+        "row": 1,
+        "col": 2
+      },
+      {
+        "id": "H1_3",
+        "role": "passive",
+        "side": "hole",
+        "label": "B4",
+        "row": 1,
+        "col": 3
+      },
+      {
+        "id": "H1_4",
+        "role": "passive",
+        "side": "hole",
+        "label": "B5",
+        "row": 1,
+        "col": 4
+      },
+      {
+        "id": "H1_5",
+        "role": "passive",
+        "side": "hole",
+        "label": "B6",
+        "row": 1,
+        "col": 5
+      },
+      {
+        "id": "H1_6",
+        "role": "passive",
+        "side": "hole",
+        "label": "B7",
+        "row": 1,
+        "col": 6
+      },
+      {
+        "id": "H1_7",
+        "role": "passive",
+        "side": "hole",
+        "label": "B8",
+        "row": 1,
+        "col": 7
+      },
+      {
+        "id": "H1_8",
+        "role": "passive",
+        "side": "hole",
+        "label": "B9",
+        "row": 1,
+        "col": 8
+      },
+      {
+        "id": "H1_9",
+        "role": "passive",
+        "side": "hole",
+        "label": "B10",
+        "row": 1,
+        "col": 9
+      },
+      {
+        "id": "H1_10",
+        "role": "passive",
+        "side": "hole",
+        "label": "B11",
+        "row": 1,
+        "col": 10
+      },
+      {
+        "id": "H1_11",
+        "role": "passive",
+        "side": "hole",
+        "label": "B12",
+        "row": 1,
+        "col": 11
+      },
+      {
+        "id": "H1_12",
+        "role": "passive",
+        "side": "hole",
+        "label": "B13",
+        "row": 1,
+        "col": 12
+      },
+      {
+        "id": "H1_13",
+        "role": "passive",
+        "side": "hole",
+        "label": "B14",
+        "row": 1,
+        "col": 13
+      },
+      {
+        "id": "H1_14",
+        "role": "passive",
+        "side": "hole",
+        "label": "B15",
+        "row": 1,
+        "col": 14
+      },
+      {
+        "id": "H1_15",
+        "role": "passive",
+        "side": "hole",
+        "label": "B16",
+        "row": 1,
+        "col": 15
+      },
+      {
+        "id": "H2_0",
+        "role": "passive",
+        "side": "hole",
+        "label": "C1",
+        "row": 2,
+        "col": 0
+      },
+      {
+        "id": "H2_1",
+        "role": "passive",
+        "side": "hole",
+        "label": "C2",
+        "row": 2,
+        "col": 1
+      },
+      {
+        "id": "H2_2",
+        "role": "passive",
+        "side": "hole",
+        "label": "C3",
+        "row": 2,
+        "col": 2
+      },
+      {
+        "id": "H2_3",
+        "role": "passive",
+        "side": "hole",
+        "label": "C4",
+        "row": 2,
+        "col": 3
+      },
+      {
+        "id": "H2_4",
+        "role": "passive",
+        "side": "hole",
+        "label": "C5",
+        "row": 2,
+        "col": 4
+      },
+      {
+        "id": "H2_5",
+        "role": "passive",
+        "side": "hole",
+        "label": "C6",
+        "row": 2,
+        "col": 5
+      },
+      {
+        "id": "H2_6",
+        "role": "passive",
+        "side": "hole",
+        "label": "C7",
+        "row": 2,
+        "col": 6
+      },
+      {
+        "id": "H2_7",
+        "role": "passive",
+        "side": "hole",
+        "label": "C8",
+        "row": 2,
+        "col": 7
+      },
+      {
+        "id": "H2_8",
+        "role": "passive",
+        "side": "hole",
+        "label": "C9",
+        "row": 2,
+        "col": 8
+      },
+      {
+        "id": "H2_9",
+        "role": "passive",
+        "side": "hole",
+        "label": "C10",
+        "row": 2,
+        "col": 9
+      },
+      {
+        "id": "H2_10",
+        "role": "passive",
+        "side": "hole",
+        "label": "C11",
+        "row": 2,
+        "col": 10
+      },
+      {
+        "id": "H2_11",
+        "role": "passive",
+        "side": "hole",
+        "label": "C12",
+        "row": 2,
+        "col": 11
+      },
+      {
+        "id": "H2_12",
+        "role": "passive",
+        "side": "hole",
+        "label": "C13",
+        "row": 2,
+        "col": 12
+      },
+      {
+        "id": "H2_13",
+        "role": "passive",
+        "side": "hole",
+        "label": "C14",
+        "row": 2,
+        "col": 13
+      },
+      {
+        "id": "H2_14",
+        "role": "passive",
+        "side": "hole",
+        "label": "C15",
+        "row": 2,
+        "col": 14
+      },
+      {
+        "id": "H2_15",
+        "role": "passive",
+        "side": "hole",
+        "label": "C16",
+        "row": 2,
+        "col": 15
+      },
+      {
+        "id": "H3_0",
+        "role": "passive",
+        "side": "hole",
+        "label": "D1",
+        "row": 3,
+        "col": 0
+      },
+      {
+        "id": "H3_1",
+        "role": "passive",
+        "side": "hole",
+        "label": "D2",
+        "row": 3,
+        "col": 1
+      },
+      {
+        "id": "H3_2",
+        "role": "passive",
+        "side": "hole",
+        "label": "D3",
+        "row": 3,
+        "col": 2
+      },
+      {
+        "id": "H3_3",
+        "role": "passive",
+        "side": "hole",
+        "label": "D4",
+        "row": 3,
+        "col": 3
+      },
+      {
+        "id": "H3_4",
+        "role": "passive",
+        "side": "hole",
+        "label": "D5",
+        "row": 3,
+        "col": 4
+      },
+      {
+        "id": "H3_5",
+        "role": "passive",
+        "side": "hole",
+        "label": "D6",
+        "row": 3,
+        "col": 5
+      },
+      {
+        "id": "H3_6",
+        "role": "passive",
+        "side": "hole",
+        "label": "D7",
+        "row": 3,
+        "col": 6
+      },
+      {
+        "id": "H3_7",
+        "role": "passive",
+        "side": "hole",
+        "label": "D8",
+        "row": 3,
+        "col": 7
+      },
+      {
+        "id": "H3_8",
+        "role": "passive",
+        "side": "hole",
+        "label": "D9",
+        "row": 3,
+        "col": 8
+      },
+      {
+        "id": "H3_9",
+        "role": "passive",
+        "side": "hole",
+        "label": "D10",
+        "row": 3,
+        "col": 9
+      },
+      {
+        "id": "H3_10",
+        "role": "passive",
+        "side": "hole",
+        "label": "D11",
+        "row": 3,
+        "col": 10
+      },
+      {
+        "id": "H3_11",
+        "role": "passive",
+        "side": "hole",
+        "label": "D12",
+        "row": 3,
+        "col": 11
+      },
+      {
+        "id": "H3_12",
+        "role": "passive",
+        "side": "hole",
+        "label": "D13",
+        "row": 3,
+        "col": 12
+      },
+      {
+        "id": "H3_13",
+        "role": "passive",
+        "side": "hole",
+        "label": "D14",
+        "row": 3,
+        "col": 13
+      },
+      {
+        "id": "H3_14",
+        "role": "passive",
+        "side": "hole",
+        "label": "D15",
+        "row": 3,
+        "col": 14
+      },
+      {
+        "id": "H3_15",
+        "role": "passive",
+        "side": "hole",
+        "label": "D16",
+        "row": 3,
+        "col": 15
+      },
+      {
+        "id": "H4_0",
+        "role": "passive",
+        "side": "hole",
+        "label": "E1",
+        "row": 4,
+        "col": 0
+      },
+      {
+        "id": "H4_1",
+        "role": "passive",
+        "side": "hole",
+        "label": "E2",
+        "row": 4,
+        "col": 1
+      },
+      {
+        "id": "H4_2",
+        "role": "passive",
+        "side": "hole",
+        "label": "E3",
+        "row": 4,
+        "col": 2
+      },
+      {
+        "id": "H4_3",
+        "role": "passive",
+        "side": "hole",
+        "label": "E4",
+        "row": 4,
+        "col": 3
+      },
+      {
+        "id": "H4_4",
+        "role": "passive",
+        "side": "hole",
+        "label": "E5",
+        "row": 4,
+        "col": 4
+      },
+      {
+        "id": "H4_5",
+        "role": "passive",
+        "side": "hole",
+        "label": "E6",
+        "row": 4,
+        "col": 5
+      },
+      {
+        "id": "H4_6",
+        "role": "passive",
+        "side": "hole",
+        "label": "E7",
+        "row": 4,
+        "col": 6
+      },
+      {
+        "id": "H4_7",
+        "role": "passive",
+        "side": "hole",
+        "label": "E8",
+        "row": 4,
+        "col": 7
+      },
+      {
+        "id": "H4_8",
+        "role": "passive",
+        "side": "hole",
+        "label": "E9",
+        "row": 4,
+        "col": 8
+      },
+      {
+        "id": "H4_9",
+        "role": "passive",
+        "side": "hole",
+        "label": "E10",
+        "row": 4,
+        "col": 9
+      },
+      {
+        "id": "H4_10",
+        "role": "passive",
+        "side": "hole",
+        "label": "E11",
+        "row": 4,
+        "col": 10
+      },
+      {
+        "id": "H4_11",
+        "role": "passive",
+        "side": "hole",
+        "label": "E12",
+        "row": 4,
+        "col": 11
+      },
+      {
+        "id": "H4_12",
+        "role": "passive",
+        "side": "hole",
+        "label": "E13",
+        "row": 4,
+        "col": 12
+      },
+      {
+        "id": "H4_13",
+        "role": "passive",
+        "side": "hole",
+        "label": "E14",
+        "row": 4,
+        "col": 13
+      },
+      {
+        "id": "H4_14",
+        "role": "passive",
+        "side": "hole",
+        "label": "E15",
+        "row": 4,
+        "col": 14
+      },
+      {
+        "id": "H4_15",
+        "role": "passive",
+        "side": "hole",
+        "label": "E16",
+        "row": 4,
+        "col": 15
+      },
+      {
+        "id": "H5_0",
+        "role": "passive",
+        "side": "hole",
+        "label": "F1",
+        "row": 5,
+        "col": 0
+      },
+      {
+        "id": "H5_1",
+        "role": "passive",
+        "side": "hole",
+        "label": "F2",
+        "row": 5,
+        "col": 1
+      },
+      {
+        "id": "H5_2",
+        "role": "passive",
+        "side": "hole",
+        "label": "F3",
+        "row": 5,
+        "col": 2
+      },
+      {
+        "id": "H5_3",
+        "role": "passive",
+        "side": "hole",
+        "label": "F4",
+        "row": 5,
+        "col": 3
+      },
+      {
+        "id": "H5_4",
+        "role": "passive",
+        "side": "hole",
+        "label": "F5",
+        "row": 5,
+        "col": 4
+      },
+      {
+        "id": "H5_5",
+        "role": "passive",
+        "side": "hole",
+        "label": "F6",
+        "row": 5,
+        "col": 5
+      },
+      {
+        "id": "H5_6",
+        "role": "passive",
+        "side": "hole",
+        "label": "F7",
+        "row": 5,
+        "col": 6
+      },
+      {
+        "id": "H5_7",
+        "role": "passive",
+        "side": "hole",
+        "label": "F8",
+        "row": 5,
+        "col": 7
+      },
+      {
+        "id": "H5_8",
+        "role": "passive",
+        "side": "hole",
+        "label": "F9",
+        "row": 5,
+        "col": 8
+      },
+      {
+        "id": "H5_9",
+        "role": "passive",
+        "side": "hole",
+        "label": "F10",
+        "row": 5,
+        "col": 9
+      },
+      {
+        "id": "H5_10",
+        "role": "passive",
+        "side": "hole",
+        "label": "F11",
+        "row": 5,
+        "col": 10
+      },
+      {
+        "id": "H5_11",
+        "role": "passive",
+        "side": "hole",
+        "label": "F12",
+        "row": 5,
+        "col": 11
+      },
+      {
+        "id": "H5_12",
+        "role": "passive",
+        "side": "hole",
+        "label": "F13",
+        "row": 5,
+        "col": 12
+      },
+      {
+        "id": "H5_13",
+        "role": "passive",
+        "side": "hole",
+        "label": "F14",
+        "row": 5,
+        "col": 13
+      },
+      {
+        "id": "H5_14",
+        "role": "passive",
+        "side": "hole",
+        "label": "F15",
+        "row": 5,
+        "col": 14
+      },
+      {
+        "id": "H5_15",
+        "role": "passive",
+        "side": "hole",
+        "label": "F16",
+        "row": 5,
+        "col": 15
+      },
+      {
+        "id": "H6_0",
+        "role": "passive",
+        "side": "hole",
+        "label": "G1",
+        "row": 6,
+        "col": 0
+      },
+      {
+        "id": "H6_1",
+        "role": "passive",
+        "side": "hole",
+        "label": "G2",
+        "row": 6,
+        "col": 1
+      },
+      {
+        "id": "H6_2",
+        "role": "passive",
+        "side": "hole",
+        "label": "G3",
+        "row": 6,
+        "col": 2
+      },
+      {
+        "id": "H6_3",
+        "role": "passive",
+        "side": "hole",
+        "label": "G4",
+        "row": 6,
+        "col": 3
+      },
+      {
+        "id": "H6_4",
+        "role": "passive",
+        "side": "hole",
+        "label": "G5",
+        "row": 6,
+        "col": 4
+      },
+      {
+        "id": "H6_5",
+        "role": "passive",
+        "side": "hole",
+        "label": "G6",
+        "row": 6,
+        "col": 5
+      },
+      {
+        "id": "H6_6",
+        "role": "passive",
+        "side": "hole",
+        "label": "G7",
+        "row": 6,
+        "col": 6
+      },
+      {
+        "id": "H6_7",
+        "role": "passive",
+        "side": "hole",
+        "label": "G8",
+        "row": 6,
+        "col": 7
+      },
+      {
+        "id": "H6_8",
+        "role": "passive",
+        "side": "hole",
+        "label": "G9",
+        "row": 6,
+        "col": 8
+      },
+      {
+        "id": "H6_9",
+        "role": "passive",
+        "side": "hole",
+        "label": "G10",
+        "row": 6,
+        "col": 9
+      },
+      {
+        "id": "H6_10",
+        "role": "passive",
+        "side": "hole",
+        "label": "G11",
+        "row": 6,
+        "col": 10
+      },
+      {
+        "id": "H6_11",
+        "role": "passive",
+        "side": "hole",
+        "label": "G12",
+        "row": 6,
+        "col": 11
+      },
+      {
+        "id": "H6_12",
+        "role": "passive",
+        "side": "hole",
+        "label": "G13",
+        "row": 6,
+        "col": 12
+      },
+      {
+        "id": "H6_13",
+        "role": "passive",
+        "side": "hole",
+        "label": "G14",
+        "row": 6,
+        "col": 13
+      },
+      {
+        "id": "H6_14",
+        "role": "passive",
+        "side": "hole",
+        "label": "G15",
+        "row": 6,
+        "col": 14
+      },
+      {
+        "id": "H6_15",
+        "role": "passive",
+        "side": "hole",
+        "label": "G16",
+        "row": 6,
+        "col": 15
+      },
+      {
+        "id": "H7_0",
+        "role": "passive",
+        "side": "hole",
+        "label": "H1",
+        "row": 7,
+        "col": 0
+      },
+      {
+        "id": "H7_1",
+        "role": "passive",
+        "side": "hole",
+        "label": "H2",
+        "row": 7,
+        "col": 1
+      },
+      {
+        "id": "H7_2",
+        "role": "passive",
+        "side": "hole",
+        "label": "H3",
+        "row": 7,
+        "col": 2
+      },
+      {
+        "id": "H7_3",
+        "role": "passive",
+        "side": "hole",
+        "label": "H4",
+        "row": 7,
+        "col": 3
+      },
+      {
+        "id": "H7_4",
+        "role": "passive",
+        "side": "hole",
+        "label": "H5",
+        "row": 7,
+        "col": 4
+      },
+      {
+        "id": "H7_5",
+        "role": "passive",
+        "side": "hole",
+        "label": "H6",
+        "row": 7,
+        "col": 5
+      },
+      {
+        "id": "H7_6",
+        "role": "passive",
+        "side": "hole",
+        "label": "H7",
+        "row": 7,
+        "col": 6
+      },
+      {
+        "id": "H7_7",
+        "role": "passive",
+        "side": "hole",
+        "label": "H8",
+        "row": 7,
+        "col": 7
+      },
+      {
+        "id": "H7_8",
+        "role": "passive",
+        "side": "hole",
+        "label": "H9",
+        "row": 7,
+        "col": 8
+      },
+      {
+        "id": "H7_9",
+        "role": "passive",
+        "side": "hole",
+        "label": "H10",
+        "row": 7,
+        "col": 9
+      },
+      {
+        "id": "H7_10",
+        "role": "passive",
+        "side": "hole",
+        "label": "H11",
+        "row": 7,
+        "col": 10
+      },
+      {
+        "id": "H7_11",
+        "role": "passive",
+        "side": "hole",
+        "label": "H12",
+        "row": 7,
+        "col": 11
+      },
+      {
+        "id": "H7_12",
+        "role": "passive",
+        "side": "hole",
+        "label": "H13",
+        "row": 7,
+        "col": 12
+      },
+      {
+        "id": "H7_13",
+        "role": "passive",
+        "side": "hole",
+        "label": "H14",
+        "row": 7,
+        "col": 13
+      },
+      {
+        "id": "H7_14",
+        "role": "passive",
+        "side": "hole",
+        "label": "H15",
+        "row": 7,
+        "col": 14
+      },
+      {
+        "id": "H7_15",
+        "role": "passive",
+        "side": "hole",
+        "label": "H16",
+        "row": 7,
+        "col": 15
+      },
+      {
+        "id": "H8_0",
+        "role": "passive",
+        "side": "hole",
+        "label": "I1",
+        "row": 8,
+        "col": 0
+      },
+      {
+        "id": "H8_1",
+        "role": "passive",
+        "side": "hole",
+        "label": "I2",
+        "row": 8,
+        "col": 1
+      },
+      {
+        "id": "H8_2",
+        "role": "passive",
+        "side": "hole",
+        "label": "I3",
+        "row": 8,
+        "col": 2
+      },
+      {
+        "id": "H8_3",
+        "role": "passive",
+        "side": "hole",
+        "label": "I4",
+        "row": 8,
+        "col": 3
+      },
+      {
+        "id": "H8_4",
+        "role": "passive",
+        "side": "hole",
+        "label": "I5",
+        "row": 8,
+        "col": 4
+      },
+      {
+        "id": "H8_5",
+        "role": "passive",
+        "side": "hole",
+        "label": "I6",
+        "row": 8,
+        "col": 5
+      },
+      {
+        "id": "H8_6",
+        "role": "passive",
+        "side": "hole",
+        "label": "I7",
+        "row": 8,
+        "col": 6
+      },
+      {
+        "id": "H8_7",
+        "role": "passive",
+        "side": "hole",
+        "label": "I8",
+        "row": 8,
+        "col": 7
+      },
+      {
+        "id": "H8_8",
+        "role": "passive",
+        "side": "hole",
+        "label": "I9",
+        "row": 8,
+        "col": 8
+      },
+      {
+        "id": "H8_9",
+        "role": "passive",
+        "side": "hole",
+        "label": "I10",
+        "row": 8,
+        "col": 9
+      },
+      {
+        "id": "H8_10",
+        "role": "passive",
+        "side": "hole",
+        "label": "I11",
+        "row": 8,
+        "col": 10
+      },
+      {
+        "id": "H8_11",
+        "role": "passive",
+        "side": "hole",
+        "label": "I12",
+        "row": 8,
+        "col": 11
+      },
+      {
+        "id": "H8_12",
+        "role": "passive",
+        "side": "hole",
+        "label": "I13",
+        "row": 8,
+        "col": 12
+      },
+      {
+        "id": "H8_13",
+        "role": "passive",
+        "side": "hole",
+        "label": "I14",
+        "row": 8,
+        "col": 13
+      },
+      {
+        "id": "H8_14",
+        "role": "passive",
+        "side": "hole",
+        "label": "I15",
+        "row": 8,
+        "col": 14
+      },
+      {
+        "id": "H8_15",
+        "role": "passive",
+        "side": "hole",
+        "label": "I16",
+        "row": 8,
+        "col": 15
+      },
+      {
+        "id": "H9_0",
+        "role": "passive",
+        "side": "hole",
+        "label": "J1",
+        "row": 9,
+        "col": 0
+      },
+      {
+        "id": "H9_1",
+        "role": "passive",
+        "side": "hole",
+        "label": "J2",
+        "row": 9,
+        "col": 1
+      },
+      {
+        "id": "H9_2",
+        "role": "passive",
+        "side": "hole",
+        "label": "J3",
+        "row": 9,
+        "col": 2
+      },
+      {
+        "id": "H9_3",
+        "role": "passive",
+        "side": "hole",
+        "label": "J4",
+        "row": 9,
+        "col": 3
+      },
+      {
+        "id": "H9_4",
+        "role": "passive",
+        "side": "hole",
+        "label": "J5",
+        "row": 9,
+        "col": 4
+      },
+      {
+        "id": "H9_5",
+        "role": "passive",
+        "side": "hole",
+        "label": "J6",
+        "row": 9,
+        "col": 5
+      },
+      {
+        "id": "H9_6",
+        "role": "passive",
+        "side": "hole",
+        "label": "J7",
+        "row": 9,
+        "col": 6
+      },
+      {
+        "id": "H9_7",
+        "role": "passive",
+        "side": "hole",
+        "label": "J8",
+        "row": 9,
+        "col": 7
+      },
+      {
+        "id": "H9_8",
+        "role": "passive",
+        "side": "hole",
+        "label": "J9",
+        "row": 9,
+        "col": 8
+      },
+      {
+        "id": "H9_9",
+        "role": "passive",
+        "side": "hole",
+        "label": "J10",
+        "row": 9,
+        "col": 9
+      },
+      {
+        "id": "H9_10",
+        "role": "passive",
+        "side": "hole",
+        "label": "J11",
+        "row": 9,
+        "col": 10
+      },
+      {
+        "id": "H9_11",
+        "role": "passive",
+        "side": "hole",
+        "label": "J12",
+        "row": 9,
+        "col": 11
+      },
+      {
+        "id": "H9_12",
+        "role": "passive",
+        "side": "hole",
+        "label": "J13",
+        "row": 9,
+        "col": 12
+      },
+      {
+        "id": "H9_13",
+        "role": "passive",
+        "side": "hole",
+        "label": "J14",
+        "row": 9,
+        "col": 13
+      },
+      {
+        "id": "H9_14",
+        "role": "passive",
+        "side": "hole",
+        "label": "J15",
+        "row": 9,
+        "col": 14
+      },
+      {
+        "id": "H9_15",
+        "role": "passive",
+        "side": "hole",
+        "label": "J16",
+        "row": 9,
+        "col": 15
+      },
+      {
+        "id": "H10_0",
+        "role": "passive",
+        "side": "hole",
+        "label": "K1",
+        "row": 10,
+        "col": 0
+      },
+      {
+        "id": "H10_1",
+        "role": "passive",
+        "side": "hole",
+        "label": "K2",
+        "row": 10,
+        "col": 1
+      },
+      {
+        "id": "H10_2",
+        "role": "passive",
+        "side": "hole",
+        "label": "K3",
+        "row": 10,
+        "col": 2
+      },
+      {
+        "id": "H10_3",
+        "role": "passive",
+        "side": "hole",
+        "label": "K4",
+        "row": 10,
+        "col": 3
+      },
+      {
+        "id": "H10_4",
+        "role": "passive",
+        "side": "hole",
+        "label": "K5",
+        "row": 10,
+        "col": 4
+      },
+      {
+        "id": "H10_5",
+        "role": "passive",
+        "side": "hole",
+        "label": "K6",
+        "row": 10,
+        "col": 5
+      },
+      {
+        "id": "H10_6",
+        "role": "passive",
+        "side": "hole",
+        "label": "K7",
+        "row": 10,
+        "col": 6
+      },
+      {
+        "id": "H10_7",
+        "role": "passive",
+        "side": "hole",
+        "label": "K8",
+        "row": 10,
+        "col": 7
+      },
+      {
+        "id": "H10_8",
+        "role": "passive",
+        "side": "hole",
+        "label": "K9",
+        "row": 10,
+        "col": 8
+      },
+      {
+        "id": "H10_9",
+        "role": "passive",
+        "side": "hole",
+        "label": "K10",
+        "row": 10,
+        "col": 9
+      },
+      {
+        "id": "H10_10",
+        "role": "passive",
+        "side": "hole",
+        "label": "K11",
+        "row": 10,
+        "col": 10
+      },
+      {
+        "id": "H10_11",
+        "role": "passive",
+        "side": "hole",
+        "label": "K12",
+        "row": 10,
+        "col": 11
+      },
+      {
+        "id": "H10_12",
+        "role": "passive",
+        "side": "hole",
+        "label": "K13",
+        "row": 10,
+        "col": 12
+      },
+      {
+        "id": "H10_13",
+        "role": "passive",
+        "side": "hole",
+        "label": "K14",
+        "row": 10,
+        "col": 13
+      },
+      {
+        "id": "H10_14",
+        "role": "passive",
+        "side": "hole",
+        "label": "K15",
+        "row": 10,
+        "col": 14
+      },
+      {
+        "id": "H10_15",
+        "role": "passive",
+        "side": "hole",
+        "label": "K16",
+        "row": 10,
+        "col": 15
+      },
+      {
+        "id": "H11_0",
+        "role": "passive",
+        "side": "hole",
+        "label": "L1",
+        "row": 11,
+        "col": 0
+      },
+      {
+        "id": "H11_1",
+        "role": "passive",
+        "side": "hole",
+        "label": "L2",
+        "row": 11,
+        "col": 1
+      },
+      {
+        "id": "H11_2",
+        "role": "passive",
+        "side": "hole",
+        "label": "L3",
+        "row": 11,
+        "col": 2
+      },
+      {
+        "id": "H11_3",
+        "role": "passive",
+        "side": "hole",
+        "label": "L4",
+        "row": 11,
+        "col": 3
+      },
+      {
+        "id": "H11_4",
+        "role": "passive",
+        "side": "hole",
+        "label": "L5",
+        "row": 11,
+        "col": 4
+      },
+      {
+        "id": "H11_5",
+        "role": "passive",
+        "side": "hole",
+        "label": "L6",
+        "row": 11,
+        "col": 5
+      },
+      {
+        "id": "H11_6",
+        "role": "passive",
+        "side": "hole",
+        "label": "L7",
+        "row": 11,
+        "col": 6
+      },
+      {
+        "id": "H11_7",
+        "role": "passive",
+        "side": "hole",
+        "label": "L8",
+        "row": 11,
+        "col": 7
+      },
+      {
+        "id": "H11_8",
+        "role": "passive",
+        "side": "hole",
+        "label": "L9",
+        "row": 11,
+        "col": 8
+      },
+      {
+        "id": "H11_9",
+        "role": "passive",
+        "side": "hole",
+        "label": "L10",
+        "row": 11,
+        "col": 9
+      },
+      {
+        "id": "H11_10",
+        "role": "passive",
+        "side": "hole",
+        "label": "L11",
+        "row": 11,
+        "col": 10
+      },
+      {
+        "id": "H11_11",
+        "role": "passive",
+        "side": "hole",
+        "label": "L12",
+        "row": 11,
+        "col": 11
+      },
+      {
+        "id": "H11_12",
+        "role": "passive",
+        "side": "hole",
+        "label": "L13",
+        "row": 11,
+        "col": 12
+      },
+      {
+        "id": "H11_13",
+        "role": "passive",
+        "side": "hole",
+        "label": "L14",
+        "row": 11,
+        "col": 13
+      },
+      {
+        "id": "H11_14",
+        "role": "passive",
+        "side": "hole",
+        "label": "L15",
+        "row": 11,
+        "col": 14
+      },
+      {
+        "id": "H11_15",
+        "role": "passive",
+        "side": "hole",
+        "label": "L16",
+        "row": 11,
+        "col": 15
+      }
+    ],
+    "links": [
+      [
+        "V1",
+        "V2"
+      ],
+      [
+        "G1",
+        "G2"
+      ],
+      [
+        "A1",
+        "A2"
+      ],
+      [
+        "B1",
+        "B2"
+      ],
+      [
+        "H0_0",
+        "V1"
+      ],
+      [
+        "H0_1",
+        "V1"
+      ],
+      [
+        "H0_2",
+        "V1"
+      ],
+      [
+        "H0_3",
+        "V1"
+      ],
+      [
+        "H0_4",
+        "V1"
+      ],
+      [
+        "H0_5",
+        "V1"
+      ],
+      [
+        "H0_6",
+        "V1"
+      ],
+      [
+        "H0_7",
+        "V1"
+      ],
+      [
+        "H0_8",
+        "V1"
+      ],
+      [
+        "H0_9",
+        "V1"
+      ],
+      [
+        "H0_10",
+        "V1"
+      ],
+      [
+        "H0_11",
+        "V1"
+      ],
+      [
+        "H0_12",
+        "V1"
+      ],
+      [
+        "H0_13",
+        "V1"
+      ],
+      [
+        "H0_14",
+        "V1"
+      ],
+      [
+        "H0_15",
+        "V1"
+      ],
+      [
+        "H1_0",
+        "G1"
+      ],
+      [
+        "H1_1",
+        "G1"
+      ],
+      [
+        "H1_2",
+        "G1"
+      ],
+      [
+        "H1_3",
+        "G1"
+      ],
+      [
+        "H1_4",
+        "G1"
+      ],
+      [
+        "H1_5",
+        "G1"
+      ],
+      [
+        "H1_6",
+        "G1"
+      ],
+      [
+        "H1_7",
+        "G1"
+      ],
+      [
+        "H1_8",
+        "G1"
+      ],
+      [
+        "H1_9",
+        "G1"
+      ],
+      [
+        "H1_10",
+        "G1"
+      ],
+      [
+        "H1_11",
+        "G1"
+      ],
+      [
+        "H1_12",
+        "G1"
+      ],
+      [
+        "H1_13",
+        "G1"
+      ],
+      [
+        "H1_14",
+        "G1"
+      ],
+      [
+        "H1_15",
+        "G1"
+      ],
+      [
+        "H3_0",
+        "H2_0"
+      ],
+      [
+        "H3_1",
+        "H2_1"
+      ],
+      [
+        "H3_2",
+        "H2_2"
+      ],
+      [
+        "H3_3",
+        "H2_3"
+      ],
+      [
+        "H3_4",
+        "H2_4"
+      ],
+      [
+        "H3_5",
+        "H2_5"
+      ],
+      [
+        "H3_6",
+        "H2_6"
+      ],
+      [
+        "H3_7",
+        "H2_7"
+      ],
+      [
+        "H3_8",
+        "H2_8"
+      ],
+      [
+        "H3_9",
+        "H2_9"
+      ],
+      [
+        "H3_10",
+        "H2_10"
+      ],
+      [
+        "H3_11",
+        "H2_11"
+      ],
+      [
+        "H3_12",
+        "H2_12"
+      ],
+      [
+        "H3_13",
+        "H2_13"
+      ],
+      [
+        "H3_14",
+        "H2_14"
+      ],
+      [
+        "H3_15",
+        "H2_15"
+      ],
+      [
+        "H4_0",
+        "H2_0"
+      ],
+      [
+        "H4_1",
+        "H2_1"
+      ],
+      [
+        "H4_2",
+        "H2_2"
+      ],
+      [
+        "H4_3",
+        "H2_3"
+      ],
+      [
+        "H4_4",
+        "H2_4"
+      ],
+      [
+        "H4_5",
+        "H2_5"
+      ],
+      [
+        "H4_6",
+        "H2_6"
+      ],
+      [
+        "H4_7",
+        "H2_7"
+      ],
+      [
+        "H4_8",
+        "H2_8"
+      ],
+      [
+        "H4_9",
+        "H2_9"
+      ],
+      [
+        "H4_10",
+        "H2_10"
+      ],
+      [
+        "H4_11",
+        "H2_11"
+      ],
+      [
+        "H4_12",
+        "H2_12"
+      ],
+      [
+        "H4_13",
+        "H2_13"
+      ],
+      [
+        "H4_14",
+        "H2_14"
+      ],
+      [
+        "H4_15",
+        "H2_15"
+      ],
+      [
+        "H5_0",
+        "H2_0"
+      ],
+      [
+        "H5_1",
+        "H2_1"
+      ],
+      [
+        "H5_2",
+        "H2_2"
+      ],
+      [
+        "H5_3",
+        "H2_3"
+      ],
+      [
+        "H5_4",
+        "H2_4"
+      ],
+      [
+        "H5_5",
+        "H2_5"
+      ],
+      [
+        "H5_6",
+        "H2_6"
+      ],
+      [
+        "H5_7",
+        "H2_7"
+      ],
+      [
+        "H5_8",
+        "H2_8"
+      ],
+      [
+        "H5_9",
+        "H2_9"
+      ],
+      [
+        "H5_10",
+        "H2_10"
+      ],
+      [
+        "H5_11",
+        "H2_11"
+      ],
+      [
+        "H5_12",
+        "H2_12"
+      ],
+      [
+        "H5_13",
+        "H2_13"
+      ],
+      [
+        "H5_14",
+        "H2_14"
+      ],
+      [
+        "H5_15",
+        "H2_15"
+      ],
+      [
+        "H7_0",
+        "H6_0"
+      ],
+      [
+        "H7_1",
+        "H6_1"
+      ],
+      [
+        "H7_2",
+        "H6_2"
+      ],
+      [
+        "H7_3",
+        "H6_3"
+      ],
+      [
+        "H7_4",
+        "H6_4"
+      ],
+      [
+        "H7_5",
+        "H6_5"
+      ],
+      [
+        "H7_6",
+        "H6_6"
+      ],
+      [
+        "H7_7",
+        "H6_7"
+      ],
+      [
+        "H7_8",
+        "H6_8"
+      ],
+      [
+        "H7_9",
+        "H6_9"
+      ],
+      [
+        "H7_10",
+        "H6_10"
+      ],
+      [
+        "H7_11",
+        "H6_11"
+      ],
+      [
+        "H7_12",
+        "H6_12"
+      ],
+      [
+        "H7_13",
+        "H6_13"
+      ],
+      [
+        "H7_14",
+        "H6_14"
+      ],
+      [
+        "H7_15",
+        "H6_15"
+      ],
+      [
+        "H8_0",
+        "H6_0"
+      ],
+      [
+        "H8_1",
+        "H6_1"
+      ],
+      [
+        "H8_2",
+        "H6_2"
+      ],
+      [
+        "H8_3",
+        "H6_3"
+      ],
+      [
+        "H8_4",
+        "H6_4"
+      ],
+      [
+        "H8_5",
+        "H6_5"
+      ],
+      [
+        "H8_6",
+        "H6_6"
+      ],
+      [
+        "H8_7",
+        "H6_7"
+      ],
+      [
+        "H8_8",
+        "H6_8"
+      ],
+      [
+        "H8_9",
+        "H6_9"
+      ],
+      [
+        "H8_10",
+        "H6_10"
+      ],
+      [
+        "H8_11",
+        "H6_11"
+      ],
+      [
+        "H8_12",
+        "H6_12"
+      ],
+      [
+        "H8_13",
+        "H6_13"
+      ],
+      [
+        "H8_14",
+        "H6_14"
+      ],
+      [
+        "H8_15",
+        "H6_15"
+      ],
+      [
+        "H9_0",
+        "H6_0"
+      ],
+      [
+        "H9_1",
+        "H6_1"
+      ],
+      [
+        "H9_2",
+        "H6_2"
+      ],
+      [
+        "H9_3",
+        "H6_3"
+      ],
+      [
+        "H9_4",
+        "H6_4"
+      ],
+      [
+        "H9_5",
+        "H6_5"
+      ],
+      [
+        "H9_6",
+        "H6_6"
+      ],
+      [
+        "H9_7",
+        "H6_7"
+      ],
+      [
+        "H9_8",
+        "H6_8"
+      ],
+      [
+        "H9_9",
+        "H6_9"
+      ],
+      [
+        "H9_10",
+        "H6_10"
+      ],
+      [
+        "H9_11",
+        "H6_11"
+      ],
+      [
+        "H9_12",
+        "H6_12"
+      ],
+      [
+        "H9_13",
+        "H6_13"
+      ],
+      [
+        "H9_14",
+        "H6_14"
+      ],
+      [
+        "H9_15",
+        "H6_15"
+      ],
+      [
+        "H10_0",
+        "A1"
+      ],
+      [
+        "H10_1",
+        "A1"
+      ],
+      [
+        "H10_2",
+        "A1"
+      ],
+      [
+        "H10_3",
+        "A1"
+      ],
+      [
+        "H10_4",
+        "A1"
+      ],
+      [
+        "H10_5",
+        "A1"
+      ],
+      [
+        "H10_6",
+        "A1"
+      ],
+      [
+        "H10_7",
+        "A1"
+      ],
+      [
+        "H10_8",
+        "A1"
+      ],
+      [
+        "H10_9",
+        "A1"
+      ],
+      [
+        "H10_10",
+        "A1"
+      ],
+      [
+        "H10_11",
+        "A1"
+      ],
+      [
+        "H10_12",
+        "A1"
+      ],
+      [
+        "H10_13",
+        "A1"
+      ],
+      [
+        "H10_14",
+        "A1"
+      ],
+      [
+        "H10_15",
+        "A1"
+      ],
+      [
+        "H11_0",
+        "B1"
+      ],
+      [
+        "H11_1",
+        "B1"
+      ],
+      [
+        "H11_2",
+        "B1"
+      ],
+      [
+        "H11_3",
+        "B1"
+      ],
+      [
+        "H11_4",
+        "B1"
+      ],
+      [
+        "H11_5",
+        "B1"
+      ],
+      [
+        "H11_6",
+        "B1"
+      ],
+      [
+        "H11_7",
+        "B1"
+      ],
+      [
+        "H11_8",
+        "B1"
+      ],
+      [
+        "H11_9",
+        "B1"
+      ],
+      [
+        "H11_10",
+        "B1"
+      ],
+      [
+        "H11_11",
+        "B1"
+      ],
+      [
+        "H11_12",
+        "B1"
+      ],
+      [
+        "H11_13",
+        "B1"
+      ],
+      [
+        "H11_14",
+        "B1"
+      ],
+      [
+        "H11_15",
+        "B1"
+      ]
+    ],
+    "defaults": {}
+  },
+  "mcu": {
+    "name": "MCU board",
+    "category": "Boards",
+    "symbol": "MCU",
+    "color": "#50cfc2",
+    "w": 176,
+    "pins": [
+      {
+        "id": "VCC",
+        "role": "power",
+        "side": "left",
+        "label": "VCC"
+      },
+      {
+        "id": "GND",
+        "role": "groundIn",
+        "side": "left",
+        "label": "GND"
+      },
+      {
+        "id": "IN",
+        "role": "input",
+        "side": "left",
+        "label": "IN"
+      },
+      {
+        "id": "OUT",
+        "role": "output",
+        "side": "right",
+        "label": "OUT"
+      },
+      {
+        "id": "CLK",
+        "role": "output",
+        "side": "right",
+        "label": "CLK"
+      },
+      {
+        "id": "ADC",
+        "role": "input",
+        "side": "right",
+        "label": "ADC"
+      }
+    ],
+    "defaults": {
+      "voltage": 3.3,
+      "clockMHz": 16,
+      "bits": 8,
+      "mode": "mirror"
+    }
+  },
+  "cpu": {
+    "name": "Processor",
+    "category": "Boards",
+    "symbol": "CPU",
+    "color": "#7a9cf7",
+    "w": 176,
+    "pins": [
+      {
+        "id": "VCC",
+        "role": "power",
+        "side": "left",
+        "label": "VCC"
+      },
+      {
+        "id": "GND",
+        "role": "groundIn",
+        "side": "left",
+        "label": "GND"
+      },
+      {
+        "id": "IN",
+        "role": "input",
+        "side": "left",
+        "label": "IN"
+      },
+      {
+        "id": "DATA",
+        "role": "output",
+        "side": "right",
+        "label": "DATA"
+      },
+      {
+        "id": "CLK",
+        "role": "output",
+        "side": "right",
+        "label": "CLK"
+      },
+      {
+        "id": "WE",
+        "role": "output",
+        "side": "right",
+        "label": "WE"
+      },
+      {
+        "id": "ADDR",
+        "role": "output",
+        "side": "right",
+        "label": "ADDR"
+      }
+    ],
+    "defaults": {
+      "voltage": 3.3,
+      "clockMHz": 48,
+      "bits": 8,
+      "mode": "clock"
+    }
+  },
+  "ram": {
+    "name": "RAM module",
+    "category": "Memory",
+    "symbol": "RAM",
+    "color": "#a5d382",
+    "w": 166,
+    "pins": [
+      {
+        "id": "VCC",
+        "role": "power",
+        "side": "left",
+        "label": "VCC"
+      },
+      {
+        "id": "GND",
+        "role": "groundIn",
+        "side": "left",
+        "label": "GND"
+      },
+      {
+        "id": "DIN",
+        "role": "input",
+        "side": "left",
+        "label": "DIN"
+      },
+      {
+        "id": "CLK",
+        "role": "input",
+        "side": "left",
+        "label": "CLK"
+      },
+      {
+        "id": "WE",
+        "role": "input",
+        "side": "left",
+        "label": "WE"
+      },
+      {
+        "id": "ADDR",
+        "role": "input",
+        "side": "left",
+        "label": "ADDR"
+      },
+      {
+        "id": "DOUT",
+        "role": "output",
+        "side": "right",
+        "label": "DOUT"
+      }
+    ],
+    "defaults": {
+      "voltage": 3.3,
+      "clockMHz": 25,
+      "bits": 8,
+      "capacityKB": 64
+    }
+  },
+  "rom": {
+    "name": "ROM / Flash",
+    "category": "Memory",
+    "symbol": "ROM",
+    "color": "#a5d382",
+    "w": 164,
+    "pins": [
+      {
+        "id": "VCC",
+        "role": "power",
+        "side": "left",
+        "label": "VCC"
+      },
+      {
+        "id": "GND",
+        "role": "groundIn",
+        "side": "left",
+        "label": "GND"
+      },
+      {
+        "id": "ADDR",
+        "role": "input",
+        "side": "left",
+        "label": "ADDR"
+      },
+      {
+        "id": "DOUT",
+        "role": "output",
+        "side": "right",
+        "label": "DOUT"
+      }
+    ],
+    "defaults": {
+      "voltage": 3.3,
+      "capacityKB": 128,
+      "bits": 8,
+      "clockMHz": 20
+    }
+  },
+  "resistor": {
+    "name": "Resistor",
+    "category": "Discrete",
+    "symbol": "R",
+    "color": "#e7b276",
+    "w": 130,
+    "pins": [
+      {
+        "id": "A",
+        "role": "passive",
+        "side": "left",
+        "label": "A"
+      },
+      {
+        "id": "B",
+        "role": "passive",
+        "side": "right",
+        "label": "B"
+      }
+    ],
+    "defaults": {
+      "ohms": 330,
+      "watts": 0.25
+    }
+  },
+  "led": {
+    "name": "LED",
+    "category": "Discrete",
+    "symbol": "LED",
+    "color": "#f9a1aa",
+    "w": 120,
+    "pins": [
+      {
+        "id": "A",
+        "role": "passive",
+        "side": "left",
+        "label": "A"
+      },
+      {
+        "id": "K",
+        "role": "passive",
+        "side": "right",
+        "label": "K"
+      }
+    ],
+    "defaults": {
+      "forward": 2,
+      "maxmA": 20
+    }
+  },
+  "transistor": {
+    "name": "NPN transistor",
+    "category": "Discrete",
+    "symbol": "NPN",
+    "color": "#c7a6ef",
+    "w": 146,
+    "pins": [
+      {
+        "id": "B",
+        "role": "passive",
+        "side": "left",
+        "label": "B"
+      },
+      {
+        "id": "E",
+        "role": "passive",
+        "side": "left",
+        "label": "E"
+      },
+      {
+        "id": "C",
+        "role": "passive",
+        "side": "right",
+        "label": "C"
+      }
+    ],
+    "defaults": {
+      "threshold": 0.7,
+      "onOhms": 20
+    }
+  },
+  "mosfet": {
+    "name": "N-MOSFET",
+    "category": "Discrete",
+    "symbol": "FET",
+    "color": "#c7a6ef",
+    "w": 146,
+    "pins": [
+      {
+        "id": "G",
+        "role": "passive",
+        "side": "left",
+        "label": "G"
+      },
+      {
+        "id": "S",
+        "role": "passive",
+        "side": "left",
+        "label": "S"
+      },
+      {
+        "id": "D",
+        "role": "passive",
+        "side": "right",
+        "label": "D"
+      }
+    ],
+    "defaults": {
+      "threshold": 1.8,
+      "onOhms": 1
+    }
+  },
+  "switch": {
+    "name": "SPST switch",
+    "category": "Inputs",
+    "symbol": "SW",
+    "color": "#e0bd72",
+    "w": 136,
+    "pins": [
+      {
+        "id": "A",
+        "role": "passive",
+        "side": "left",
+        "label": "A"
+      },
+      {
+        "id": "B",
+        "role": "passive",
+        "side": "right",
+        "label": "B"
+      }
+    ],
+    "defaults": {
+      "closed": false
+    }
+  },
+  "sensor": {
+    "name": "Analog sensor",
+    "category": "Inputs",
+    "symbol": "SEN",
+    "color": "#71ccde",
+    "w": 152,
+    "pins": [
+      {
+        "id": "VCC",
+        "role": "power",
+        "side": "left",
+        "label": "VCC"
+      },
+      {
+        "id": "GND",
+        "role": "groundIn",
+        "side": "left",
+        "label": "GND"
+      },
+      {
+        "id": "OUT",
+        "role": "output",
+        "side": "right",
+        "label": "OUT"
+      }
+    ],
+    "defaults": {
+      "voltage": 3.3,
+      "level": 50
+    }
+  },
+  "and": {
+    "name": "AND gate",
+    "category": "Logic",
+    "symbol": "AND",
+    "color": "#bd9ae8",
+    "w": 138,
+    "pins": [
+      {
+        "id": "VCC",
+        "role": "power",
+        "side": "left",
+        "label": "VCC"
+      },
+      {
+        "id": "GND",
+        "role": "groundIn",
+        "side": "left",
+        "label": "GND"
+      },
+      {
+        "id": "A",
+        "role": "input",
+        "side": "left",
+        "label": "A"
+      },
+      {
+        "id": "B",
+        "role": "input",
+        "side": "left",
+        "label": "B"
+      },
+      {
+        "id": "Y",
+        "role": "output",
+        "side": "right",
+        "label": "Y"
+      }
+    ],
+    "defaults": {
+      "voltage": 3.3
+    }
+  },
+  "not": {
+    "name": "NOT gate",
+    "category": "Logic",
+    "symbol": "NOT",
+    "color": "#bd9ae8",
+    "w": 138,
+    "pins": [
+      {
+        "id": "VCC",
+        "role": "power",
+        "side": "left",
+        "label": "VCC"
+      },
+      {
+        "id": "GND",
+        "role": "groundIn",
+        "side": "left",
+        "label": "GND"
+      },
+      {
+        "id": "A",
+        "role": "input",
+        "side": "left",
+        "label": "A"
+      },
+      {
+        "id": "Y",
+        "role": "output",
+        "side": "right",
+        "label": "Y"
+      }
+    ],
+    "defaults": {
+      "voltage": 3.3
+    }
+  },
+  "meter": {
+    "name": "Voltmeter",
+    "category": "Instruments",
+    "symbol": "V",
+    "color": "#77dcd3",
+    "w": 142,
+    "pins": [
+      {
+        "id": "+",
+        "role": "passive",
+        "side": "left",
+        "label": "+"
+      },
+      {
+        "id": "-",
+        "role": "passive",
+        "side": "left",
+        "label": "-"
+      }
+    ],
+    "defaults": {}
+  }
+}

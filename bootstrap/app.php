@@ -9,7 +9,7 @@ $app = Application::configure(basePath: dirname(__DIR__))
     ->create();
 
 if (is_file(__DIR__.'/hostinger.flag')) {
-    $private = dirname(__DIR__, 2).'/private';
+    $private = dirname(__DIR__, 3).'/private';
     $app->useEnvironmentPath($private);
     $app->useStoragePath($private.'/storage');
 }
