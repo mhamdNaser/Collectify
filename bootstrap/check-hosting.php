@@ -24,6 +24,15 @@ try {
     reportCheck('Session driver file', config('session.driver')==='file');
     $app->make('db')->connection()->getPdo();
     reportCheck('Database connection', true);
+    reportCheck('Admin columns', Illuminate\Support\Facades\Schema::hasColumns('users',['is_admin','last_login_at','password']));
+    reportCheck('Login history columns', Illuminate\Support\Facades\Schema::hasColumns('login_events',['email','channel','success','created_at']));
+    if (Illuminate\Support\Facades\Schema::hasColumn('users','is_admin')) {
+        $admins = Illuminate\Support\Facades\DB::table('users')->where('is_admin',true)->pluck('password');
+        reportCheck('Admin exists', $admins->isNotEmpty());
+        if ($admins->isNotEmpty()) {
+            reportCheck('Admin password format', $admins->every(fn($hash)=>password_get_info((string)$hash)['algoName'] === (config('hashing.driver')==='argon'?'argon2i':config('hashing.driver'))));
+        }
+    }
     foreach (['users','parts','login_events','part_usage'] as $table) {
         reportCheck($table, Illuminate\Support\Facades\Schema::hasTable($table));
     }
