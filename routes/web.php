@@ -31,6 +31,8 @@ Route::post('/contact', function (Illuminate\Http\Request $request) {
     );
     return redirect('/contact')->with('sent', true);
 })->middleware('throttle:5,1,studio5');
-Route::get('/studio',function(){return redirect('/studio/index.html');});
+foreach(['/studio','/studio/index.html'] as $path){
+ Route::get($path,fn()=>redirect()->away(config('studio.url')));
+}
 Route::get('/login',fn()=>response()->json(['message'=>'Unauthenticated.'],401))->name('login');
 require __DIR__.'/management.php';

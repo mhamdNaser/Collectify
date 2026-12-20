@@ -35,4 +35,14 @@ foreach(['parts','logins'] as $tab){
  $html=(new AdminController)->index($r)->getContent();
  check(str_contains($html,$tab==='parts'?'R2':'test@example.test'));
 }
+$user->name='Tester';
+$user->email='admin@example.test';
+$user->password=bin2hex(random_bytes(16));
+$user->save();
+$part=['id'=>'id1','type'=>$code,'params'=>['ohms'=>330],'x'=>0,'y'=>0,'label'=>'R'];
+$payload=['name'=>'Demo','design'=>['name'=>'Demo','components'=>[$part],'wires'=>[]]];
+$r=Request::create('/api/projects','POST',$payload);
+$r->setUserResolver(fn()=>$user);
+$response=(new App\Http\Controllers\ProjectController)->store($r);
+check($response->status()===201);
 echo "Catalog checks passed\n";
