@@ -1,13 +1,15 @@
 <?php
 if (PHP_SAPI !== 'cli') { http_response_code(404); exit; }
 $root = dirname(__DIR__);
-$private = dirname(__DIR__, 3).'/private';
+require_once __DIR__.'/hosting-path.php';
+$runtime = hostingRoot($root);
 function reportCheck(string $name, bool $ok): void {
     echo $name.' '.($ok?'OK':'FAILED').PHP_EOL;
 }
 reportCheck('PHP 8.2+', PHP_VERSION_ID >= 80200);
-reportCheck('Hostinger flag', is_file(__DIR__.'/hostinger.flag'));
-reportCheck('Environment file', is_readable($private.'/.env'));
+echo 'Runtime: '.($runtime === $root ? 'repository' : 'private').PHP_EOL;
+reportCheck('Root .htaccess', is_readable($root.'/.htaccess'));
+reportCheck('Environment file', is_readable($runtime.'/.env'));
 reportCheck('Autoloader', is_readable($root.'/vendor/autoload.php'));
 try {
     require $root.'/vendor/autoload.php';

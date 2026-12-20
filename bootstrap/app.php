@@ -8,11 +8,13 @@ $app = Application::configure(basePath: dirname(__DIR__))
     ->withExceptions(function (Exceptions $exceptions): void {})
     ->create();
 
-if (is_file(__DIR__.'/hostinger.flag')) {
-    $private = dirname(__DIR__, 3).'/private';
-    require_once __DIR__.'/hostinger-storage.php';
-    prepareHostingerStorage($private, __DIR__);
-    $app->useEnvironmentPath($private);
-    $app->useStoragePath($private.'/storage');
+require_once __DIR__.'/hosting-path.php';
+require_once __DIR__.'/hostinger-storage.php';
+$root = dirname(__DIR__);
+$runtime = hostingRoot($root);
+prepareHostingerStorage($runtime, __DIR__);
+if ($runtime !== $root) {
+    $app->useEnvironmentPath($runtime);
+    $app->useStoragePath($runtime.'/storage');
 }
 return $app;

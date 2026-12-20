@@ -30,7 +30,7 @@ jobs:
           test -s public/site/preferences.js
           test -s public/site/brand.css
           git init -b hostinger-api "$RUNNER_TEMP/release"
-          cp hostinger.htaccess "$RUNNER_TEMP/release/.htaccess"
+          cp .htaccess "$RUNNER_TEMP/release/.htaccess"
           cp -R app bootstrap config database public resources routes vendor artisan composer.json composer.lock "$RUNNER_TEMP/release/"
           cd "$RUNNER_TEMP/release"
           rm -f bootstrap/cache/*.php

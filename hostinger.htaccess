@@ -1,7 +1,12 @@
 Options -Indexes -MultiViews
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
 RewriteEngine On
 RewriteCond %{HTTP_HOST} !^api\.collectify\.sbs$ [NC]
 RewriteRule ^ - [F]
+RewriteRule (^|/)\. - [F]
+RewriteRule ^(vendor|storage|bootstrap|database|config|resources|routes|app|tests)(/|$) - [F,NC]
 RewriteRule ^public/(index\.php|site/[a-zA-Z0-9_.-]+\.(css|js))$ - [END]
 RewriteRule ^site/([a-zA-Z0-9_.-]+\.(css|js))$ public/site/$1 [END]
 RewriteRule ^ public/index.php [END]
